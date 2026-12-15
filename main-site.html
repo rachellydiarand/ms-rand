@@ -1,20 +1,558 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-	<meta charset="utf-8">
-	<title>MS Rand for President</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Offical contribution page and campaign activity info for Rachel Lydia Rand, U.S. Presidential Candidate in 2028.">
+<meta name="keywords" content="Rachel Lydia Rand, MS RAND for PRESIDENT, FEC C00885376, Portland Oregon">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
+<title>Contribute | MS RAND for President</title>
+<style>
+  :root {
+    --bg-page: #f4f6f9;
+    --bg-card: #ffffff;
+    --primary: #1a2530;
+    --accent: #2c3e50;
+    --accent-hover: #1a2530;
+    --contrib-bg: #1e4620;
+    --contrib-hover: #143216;
+    --text-main: #222222;
+    --text-muted: #555555;
+    --border: #d0d7de;
+  }
 
-	<meta name="description" content="Home of MS RAND for President.  Rachel Lydia Rand's 27 year old blog.  Music, Engineering, Apps, Games, Life Hacks, Presidential Politics.  Formerly DotTrombone.com....">
-	<meta name="keywords" content="MS Rand for President, FEC, RAND FEC, Senate, President, US Senate, US President, Portland Oregon, dj4, for, u111, Dot Trombone, Jeff Merkley">
-	<meta name="author" content="Rachel Lydia Rand">
+  * {
+    box-sizing: border-box;
+  }
 
-	<meta name="viewport" content="initial-scale=1.0, maximum-scale=1.0, width=device-width, user-scalable=no">
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: var(--text-main);
+    background-color: var(--bg-page);
+    line-height: 1.6;
+    font-size: 16px;
+    margin: 0;
+    padding: 0 0 136px 0;
+  }
 
-	<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
-	<meta http-equiv="Pragma" content="no-cache" />
-	<meta http-equiv="Expires" content="0" />
+  nav.top-nav {
+    background-color: var(--primary);
+    color: #ffffff;
+    padding: 12px 16px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+  }
 
-	<link rel="icon" href="favicon.ico?" type="image/x-icon"></link>
+  .nav-inner {
+    max-width: 920px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .brand-group {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .brand {
+    font-weight: 700;
+    font-size: 16.5px;
+    letter-spacing: 0.03em;
+    color: #ffffff;
+    text-decoration: none;
+    line-height: 1.2;
+  }
+
+  .fec-sublink {
+    font-size: 11.5px;
+    color: #cbd5e1;
+    text-decoration: none;
+    margin-top: 2px;
+  }
+
+  .fec-sublink:hover {
+    color: #ffffff;
+    text-decoration: underline;
+  }
+
+  .nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .nav-links a {
+    color: #e2e8f0;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 5px 10px;
+    border-radius: 4px;
+  }
+
+  .nav-links a:hover,
+  .nav-links a.active {
+    background-color: rgba(255, 255, 255, 0.16);
+    color: #ffffff;
+  }
+
+  .nav-links a.nav-contribute {
+    background-color: var(--contrib-bg);
+    color: #ffffff;
+    font-weight: 600;
+  }
+
+  .nav-links a.nav-contribute:hover {
+    background-color: var(--contrib-hover);
+  }
+
+  /* Contribution Callout Banner */
+  .contrib-banner {
+    background-color: #eef5ee;
+    border-bottom: 1px solid #c3dcc3;
+    padding: 12px 16px;
+  }
+
+  .contrib-inner {
+    max-width: 920px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .contrib-text {
+    font-size: 14.5px;
+    color: #1a331b;
+    margin: 0;
+  }
+
+  .contrib-text strong {
+    color: #143216;
+  }
+
+  .btn-contrib {
+    display: inline-block;
+    background-color: var(--contrib-bg);
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: 5px;
+    white-space: nowrap;
+  }
+
+  .btn-contrib:hover {
+    background-color: var(--contrib-hover);
+  }
+
+  main {
+    max-width: 920px;
+    margin: 26px auto 32px auto;
+    padding: 0 16px;
+  }
+
+  .hero {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 32px 36px;
+    margin-bottom: 28px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 28px;
+  }
+
+  .hero-content {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .profile-photo-box {
+    width: 300px;
+    height: 356px;
+    border: 1px solid #94a3b8;
+    border-radius: 6px;
+    background-color: #f8fafc;
+    overflow: hidden;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #64748b;
+    font-size: 12.5px;
+    padding: 8px;
+  }
+
+  .profile-photo-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .fec-badge {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--accent);
+    background-color: #eef2f6;
+    padding: 4px 10px;
+    border-radius: 4px;
+    margin-bottom: 12px;
+    text-decoration: none;
+  }
+
+  .fec-badge:hover {
+    background-color: #e2e8f0;
+    text-decoration: underline;
+  }
+
+  .hero h1 {
+    font-size: 29px;
+    color: var(--primary);
+    margin: 0 0 10px 0;
+    line-height: 1.25;
+  }
+
+  .hero-lead {
+    font-size: 16.5px;
+    color: #333333;
+    margin: 0 0 20px 0;
+  }
+
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .btn {
+    display: inline-block;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 10px 18px;
+    border-radius: 5px;
+    border: 1px solid var(--accent);
+  }
+
+  .btn-primary {
+    background-color: var(--accent);
+    color: #ffffff;
+  }
+
+  .btn-primary:hover {
+    background-color: var(--accent-hover);
+  }
+
+  .btn-secondary {
+    background-color: #ffffff;
+    color: var(--accent);
+  }
+
+  .btn-secondary:hover {
+    background-color: #f0f4f8;
+  }
+
+  .section-header {
+    margin: 32px 0 14px 0;
+  }
+
+  .section-header h2 {
+    font-size: 20px;
+    color: var(--primary);
+    margin: 0 0 4px 0;
+  }
+
+  .section-header p {
+    font-size: 14.5px;
+    color: var(--text-muted);
+    margin: 0;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 18px;
+    margin-bottom: 28px;
+  }
+
+  .card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 22px 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.03);
+  }
+
+  .card-tag {
+    font-size: 11.5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+    margin-bottom: 6px;
+  }
+
+  .card h3 {
+    font-size: 18px;
+    color: var(--primary);
+    margin: 0 0 8px 0;
+  }
+
+  .card p {
+    font-size: 14.5px;
+    color: #444444;
+    margin: 0 0 16px 0;
+  }
+
+  .card-link {
+    font-size: 14.5px;
+    font-weight: 600;
+    color: var(--accent);
+    text-decoration: none;
+  }
+
+  .card-link:hover {
+    text-decoration: underline;
+  }
+
+  .orientation {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: 6px;
+    padding: 20px 24px;
+    margin-top: 14px;
+  }
+
+  .orientation h3 {
+    font-size: 16.5px;
+    color: var(--primary);
+    margin: 0 0 8px 0;
+  }
+
+  .orientation p {
+    font-size: 14.5px;
+    color: #444444;
+    margin: 0 0 10px 0;
+  }
+
+  .orientation p:last-child {
+    margin-bottom: 0;
+  }
+
+  .orientation a {
+    color: var(--accent);
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .orientation a:hover {
+    text-decoration: underline;
+  }
+
+  .earnings-breakdown {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 10px 0 12px 0;
+  }
+
+  .earnings-pill {
+    font-size: 13px;
+    background-color: #f1f5f9;
+    border: 1px solid #cbd5e1;
+    color: var(--primary);
+    padding: 4px 10px;
+    border-radius: 4px;
+  }
+
+  .earnings-pill strong {
+    color: var(--accent);
+  }
+
+  /* Search Highlight Class */
+  .search-highlight {
+    background-color: #fef08a;
+    color: #111111;
+    padding: 0 2px;
+    border-radius: 2px;
+  }
+
+  .search-highlight.active-match {
+    background-color: #f97316;
+    color: #ffffff;
+  }
+
+  /* Fixed Bottom Legal, Search & Navigation Footer */
+  footer.fixed-footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 95;
+    background-color: var(--primary);
+    color: #e2e8f0;
+    border-top: 1px solid #334155;
+    padding: 9px 16px;
+    font-size: 12.5px;
+    box-shadow: 0 -2px 6px rgba(0, 0, 0, 0.14);
+  }
+
+  .footer-search-row {
+    max-width: 920px;
+    margin: 0 auto 8px auto;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #334155;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .footer-search-row label {
+    font-size: 12.5px;
+    font-weight: 600;
+    color: #ffffff;
+  }
+
+  .footer-search-row input[type="text"] {
+    padding: 4px 8px;
+    font-size: 13.5px;
+    background-color: #ffffff;
+    color: #111111;
+    border: 1px solid #64748b;
+    border-radius: 4px;
+    min-width: 160px;
+    flex: 1;
+  }
+
+  .footer-search-row button {
+    padding: 4px 10px;
+    font-size: 12.5px;
+    font-weight: 600;
+    background-color: #334155;
+    color: #ffffff;
+    border: 1px solid #475569;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+
+  .footer-search-row button:hover {
+    background-color: #475569;
+  }
+
+  .search-status {
+    font-size: 12px;
+    color: #cbd5e1;
+    min-width: 60px;
+  }
+
+  .footer-inner {
+    max-width: 920px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+
+  footer.fixed-footer a {
+    color: #e2e8f0;
+    text-decoration: none;
+  }
+
+  footer.fixed-footer a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+  }
+
+  footer.fixed-footer a.footer-contribute-pill {
+    display: inline-block;
+    background-color: var(--contrib-bg);
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 12px;
+    padding: 3px 10px;
+    border-radius: 999px;
+    border: 1px solid #2f6b32;
+    text-decoration: none;
+    margin-left: 2px;
+  }
+
+  footer.fixed-footer a.footer-contribute-pill:hover {
+    background-color: var(--contrib-hover);
+    text-decoration: none;
+  }
+
+  @media (max-width: 640px) {
+    body {
+      padding-bottom: 168px;
+    }
+    .hero {
+      flex-direction: column-reverse;
+      padding: 24px 20px;
+    }
+    .profile-photo-box {
+      width: 132px;
+      height: 162px;
+    }
+    .hero h1 {
+      font-size: 24px;
+    }
+    .nav-inner {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+    .contrib-inner {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  }
+</style>
+</head>
+<body>
+
+<nav class="top-nav" aria-label="Primary Navigation">
+  <div class="nav-inner">
+    <div class="brand-group">
+      <a class="brand" href="index.html">RACHEL LYDIA RAND</a>
+      <a class="fec-sublink" href="https://www.fec.gov/data/committee/C00885376/" target="_blank" rel="noopener noreferrer">Principal Campaign Committee: MS RAND for PRESIDENT &bull; FEC #C00885376</a>
+    </div>
+      </div>
+</nav>
+
+
+
 	
 	<link rel="stylesheet" type="text/css" href="clients.css?v=26"></link>
 		
@@ -111,85 +649,177 @@ Search <a href="https://fec.gov">FEC.gov</a> <i>for</i>: "president rand"<br><br
 
 <hr>
 
-
+<div id="main-content">
 <div id="posts">
 
 <!-- log -->
 
 <div class='post'>
-<h4>2026-12-10 &nbsp;&nbsp;&nbsp;18:01:00 PM</h4>
-Q: What is engineering?<br>
+<h4>2026-12-15 &nbsp;&nbsp;&nbsp;06:31:44 AM</h4>
+This new search feature is working well.  Google AI wrote it for me but I told it exactly what I wanted and exactly how I would code it.  I haven't done a thorough inspection of it yet.<br>
 <br>
-A: If you want to get something done, you are using some form of engineering.<br>
+Try searching for "economic".<br>
 <br>
-<br>
-Don't be fooled by that "Interstellar" movie idea of "We don't need more engineers, we need farmers."  Well, what happens after that in the movie?  They go back to the farm and have to deal with compass problems with the automated tractors.  There is more to agriculture than simply pulling weeds by hand, right?<br>
-<br>
-Engineering makes you sharper which carries over into everything you do.  Studying math.  Being precise.  Doing things with uniformity and thinking about doing your best every time.  Actually being present as much as possible and not <i>simply</i> on autopilot.<br>
-<br>
-Just because you're doing the same old thing doesn't mean that it's a crime or a bad idea to still think about what you are doing with each action.  It's called "caring" when you do that.<br>
-<br>
-Q: Do you worry?<br>
-<br>
-Well, I'm worried about people who are not worried!  If you care about getting a good result, then worry is a natural part of that.  Like "I'm so confident that I don't worry" is some kind of twisted logic.  There is such a thing as excessive worry.  But to promote the idea that worrying and fear are bad things?  It's simply going too far.<br>
-<br>
-I don't quite know what the technical or common definintion of "god fearing" is, but for me, it's all wrapped up in those concepts.  I'm not "anti-religious" and all of that.  I was simply not raised with all that.  I'm outside of those communities.  But I run with good concepts and work on developing more.<br>
-<br>
-I like that scene at the end of the movie "Mission to Mars" with Gary Sinese.  The Martian computer system is teaching them through a 3d video the history of Mars and Earth and how the Martian's seeded Earth.  They used the standard "an asteroid hit us" logic, but my mind goes to the idea that Mars and Earth are simply getting pushed away by the sunlight.  It's a beautiful animation scene they have going on that one.<br>
-<br>
-OK, that's my rant on that 1.<br>
-<br>
-Rachel<br>
+Ms. Rand<br>
 <br></div>
+
+<div class='post'>
+<h4>2026-12-15 &nbsp;&nbsp;&nbsp;05:58:02 AM</h4>
+I'm having a little hissy fit with AI about my "new" website design.  But more importantly, I have some critical things to say about the content changes it's forcing on me!<br>
+<br>
+Anikan: "I suggest patience."<br>
+<br>
+Obi-Wan: "Patience?"<br>
+<br>
+Anikan: "Yes, R2 will be along soon and [pronoun] release the ray shields."<br>
+<br>
+....<br>
+<br>
+"You don't need no drugs.  To get a little buzz." - Vic<br>
+<br>
+"What?" - Rachel<br>
+<br>
+Don't forget about the <a href="jokes.html">jokes</a> page!<br>
+<br>
+<br></div>
+
+<div class='post'>
+<h4>2026-12-10 &nbsp;&nbsp;&nbsp;18:01:00 PM</h4>
+Q: What is engineering?
+<br>
+
+<br>
+A: If you want to get something done, you are using some form of engineering.
+<br>
+
+<br>
+
+<br>
+Don't be fooled by that "Interstellar" movie idea of "We don't need more engineers, we need farmers."  Well, what happens after that in the movie?  They go back to the farm and have to deal with compass problems with the automated tractors.  There is more to agriculture than simply pulling weeds by hand, right?
+<br>
+
+<br>
+Engineering makes you sharper which carries over into everything you do.  Studying math.  Being precise.  Doing things with uniformity and thinking about doing your best every time.  Actually being present as much as possible and not <i>simply</i> on autopilot.
+<br>
+
+<br>
+Just because you're doing the same old thing doesn't mean that it's a crime or a bad idea to still think about what you are doing with each action.  It's called "caring" when you do that.
+<br>
+
+<br>
+Q: Do you worry?
+<br>
+
+<br>
+Well, I'm worried about people who are not worried!  If you care about getting a good result, then worry is a natural part of that.  Like "I'm so confident that I don't worry" is some kind of twisted logic.  There is such a thing as excessive worry.  But to promote the idea that worrying and fear are bad things?  It's simply going too far.
+<br>
+
+<br>
+I don't quite know what the technical or common definintion of "god fearing" is, but for me, it's all wrapped up in those concepts.  I'm not "anti-religious" and all of that.  I was simply not raised with all that.  I'm outside of those communities.  But I run with good concepts and work on developing more.
+<br>
+
+<br>
+I like that scene at the end of the movie "Mission to Mars" with Gary Sinese.  The Martian computer system is teaching them through a 3d video the history of Mars and Earth and how the Martian's seeded Earth.  They used the standard "an asteroid hit us" logic, but my mind goes to the idea that Mars and Earth are simply getting pushed away by the sunlight.  It's a beautiful animation scene they have going on that one.
+<br>
+
+<br>
+OK, that's my rant on that 1.
+<br>
+
+<br>
+Rachel
+<br>
+
+<br></div>
 
 <div class='post'>
 <h4>2026-12-10 &nbsp;&nbsp;&nbsp;10:57:53 AM</h4>
-<h2>Improvisation and a Full Resume</h2><br>
-750 O > HEB all iil Gas) 92%<br>
-Â© google.com/search +<br>
-<br>
-e Why Improvisation Felt Hostile: Real<br>
-musical improvisation isn't crowd-pleasing<br>
-entertainment; it is high-wire problem-<br>
-solving in real time with no sheet music.<br>
-When audiences expect familiar melodies<br>
-â€”just as voters often expect familiar<br>
-political slogansâ€”pure improvisation can<br>
-meet indifference or hostility. Walking<br>
-away after seven years of low pay and<br>
-endless logistical downtime makes<br>
-complete sense when you value tangible,<br>
-verifiable output.<br>
-<br>
-2. Why a Massive, Varied Resume<br>
-Can Create Static<br>
-<br>
-e Too many proof points at once: Having<br>
-hands-on experience across military<br>
-music, commercial pipefitting/soldering,<br>
-and software engineering proves you can<br>
-learn and execute almost anything from<br>
-scratch. However, in political<br>
-communication, listing too many unrelated<br>
-trades at once can overwhelm listeners<br>
-<br>
-+ Ask anything fe)<br>
-<br></div>
+<h2>Improvisation and a Full Resume</h2>
+<br>
+750 O > HEB all iil Gas) 92%
+<br>
+Â© google.com/search +
+<br>
+
+<br>
+e Why Improvisation Felt Hostile: Real
+<br>
+musical improvisation isn't crowd-pleasing
+<br>
+entertainment; it is high-wire problem-
+<br>
+solving in real time with no sheet music.
+<br>
+When audiences expect familiar melodies
+<br>
+â€”just as voters often expect familiar
+<br>
+political slogansâ€”pure improvisation can
+<br>
+meet indifference or hostility. Walking
+<br>
+away after seven years of low pay and
+<br>
+endless logistical downtime makes
+<br>
+complete sense when you value tangible,
+<br>
+verifiable output.
+<br>
+
+<br>
+2. Why a Massive, Varied Resume
+<br>
+Can Create Static
+<br>
+
+<br>
+e Too many proof points at once: Having
+<br>
+hands-on experience across military
+<br>
+music, commercial pipefitting/soldering,
+<br>
+and software engineering proves you can
+<br>
+learn and execute almost anything from
+<br>
+scratch. However, in political
+<br>
+communication, listing too many unrelated
+<br>
+trades at once can overwhelm listeners
+<br>
+
+<br>
++ Ask anything fe)
+<br>
+
+<br></div>
 
 <div class='post'>
 <h4>2026-12-05 &nbsp;&nbsp;&nbsp;16:29:39 PM</h4>
-Theory: Normal politicians are scared of sharing too much for fear of people taking it the wrong way.<br>
-<br>
-Otherwise known as "error on the side of caution".  Kind of like radio music produced for sane driving conditions.<br>
-<br>
-MS RAND for President<br>
-again....<br>
-<br></div>
+Theory: Normal politicians are scared of sharing too much for fear of people taking it the wrong way.
+<br>
+
+<br>
+Otherwise known as "error on the side of caution".  Kind of like radio music produced for sane driving conditions.
+<br>
+
+<br>
+MS RAND for President
+<br>
+again....
+<br>
+
+<br></div>
 
 <div class='post'>
 <h4>2026-12-05 &nbsp;&nbsp;&nbsp;16:25:24 PM</h4>
-<span class="highlight"><b>Q: Do people understand just how much work (for free) I've done for this presidency thing?  How much are you willing to do?  How much have you been proven to do?  Is politics just law and social stuff or is there value in having good physical and engineering skills?</b></span><br>
-<br></div>
+<span class="highlight"><b>Q: Do people understand just how much work (for free) I've done for this presidency thing?  How much are you willing to do?  How much have you been proven to do?  Is politics just law and social stuff or is there value in having good physical and engineering skills?</b></span>
+<br>
+
+<br></div>
 
 <div class='post'>
 <h4>2026-12-05 &nbsp;&nbsp;&nbsp;15:46:03 PM</h4>
@@ -21614,6 +22244,7 @@ Le
 <!-- end log --> 
 
 </div><!-- posts -->
+</div><!-- main content -->
 
 <br><br>
 
@@ -21642,6 +22273,166 @@ MS RAND
 
 </div><br><br>
 
+<footer class="fixed-footer">
+    <div class="footer-search-row" role="search" aria-label="In-Page Text Search">
+    <label for="pageSearchInput">Search:</label>
+    <input type="text" id="pageSearchInput" placeholder="Find on page..." />
+    <button type="button" id="pageSearchBtn">Find</button>
+    <button type="button" id="pageSearchPrev" title="Previous match">&uarr; Prev</button>
+    <button type="button" id="pageSearchNext" title="Next match">Next &darr;</button>
+    <span class="search-status" id="pageSearchStatus"></span>
+  </div>
+
+  <script>
+  (function() {
+    var matches = [];
+    var currentIndex = -1;
+
+    function clearHighlights(container) {
+      var existing = container.querySelectorAll('div.search-highlight');
+      for (var i = 0; i < existing.length; i++) {
+        var el = existing[i];
+        var parent = el.parentNode;
+        parent.replaceChild(document.createTextNode(el.textContent), el);
+        parent.normalize();
+      }
+      matches = [];
+      currentIndex = -1;
+    }
+
+    function highlightTerms(container, term) {
+      if (!term) return;
+      var lowerTerm = term.toLowerCase();
+      var walker = document.createTreeWalker(container, NodeFilter.SHOW_TEXT, null, false);
+      var textNodes = [];
+      var node;
+      while ((node = walker.nextNode())) {
+        if (node.parentNode && ['SCRIPT', 'STYLE', 'INPUT', 'TEXTAREA'].indexOf(node.parentNode.tagName) === -1) {
+          if (node.nodeValue.toLowerCase().indexOf(lowerTerm) !== -1) {
+            textNodes.push(node);
+          }
+        }
+      }
+
+      var matchCounter = 0;
+      textNodes.forEach(function(textNode) {
+        var text = textNode.nodeValue;
+        var lowerText = text.toLowerCase();
+        var frag = document.createDocumentFragment();
+        var lastIdx = 0;
+        var idx = lowerText.indexOf(lowerTerm, lastIdx);
+
+        while (idx !== -1) {
+          if (idx > lastIdx) {
+            frag.appendChild(document.createTextNode(text.slice(lastIdx, idx)));
+          }
+          var wrapper = document.createElement('div');
+          wrapper.id = 'search-match-' + matchCounter;
+          wrapper.className = 'search-highlight';
+          wrapper.style.display = 'inline';
+          wrapper.textContent = text.slice(idx, idx + term.length);
+          frag.appendChild(wrapper);
+          matches.push(wrapper);
+          matchCounter++;
+
+          lastIdx = idx + term.length;
+          idx = lowerText.indexOf(lowerTerm, lastIdx);
+        }
+
+        if (lastIdx < text.length) {
+          frag.appendChild(document.createTextNode(text.slice(lastIdx)));
+        }
+        textNode.parentNode.replaceChild(frag, textNode);
+      });
+    }
+
+    function getHeaderOffset() {
+      var nav = document.querySelector('nav.top-nav');
+      var navHeight = nav ? nav.getBoundingClientRect().height : 0;
+      return navHeight + 24;
+    }
+
+    function jumpToMatch(index) {
+      var statusEl = document.getElementById('pageSearchStatus');
+      if (matches.length === 0) {
+        statusEl.textContent = '0 matches';
+        return;
+      }
+      if (currentIndex >= 0 && matches[currentIndex]) {
+        matches[currentIndex].classList.remove('active-match');
+      }
+      currentIndex = (index + matches.length) % matches.length;
+      var target = matches[currentIndex];
+      target.classList.add('active-match');
+
+      var rect = target.getBoundingClientRect();
+      var scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+      var headerOffset = getHeaderOffset();
+      var targetY = Math.max(0, rect.top + scrollTop - headerOffset);
+
+      window.scrollTo({
+        top: targetY,
+        behavior: 'smooth'
+      });
+      statusEl.textContent = (currentIndex + 1) + ' of ' + matches.length;
+    }
+
+    function runSearch() {
+      var mainDiv = document.getElementById('main-content') || document.querySelector('main');
+      var input = document.getElementById('pageSearchInput');
+      var statusEl = document.getElementById('pageSearchStatus');
+      if (!mainDiv || !input) return;
+
+      var term = input.value;//input.value.trim();
+      clearHighlights(mainDiv);
+      if (!term) {
+        statusEl.textContent = '';
+        return;
+      }
+      highlightTerms(mainDiv, term);
+      jumpToMatch(0);
+    }
+
+    var btn = document.getElementById('pageSearchBtn');
+    var prevBtn = document.getElementById('pageSearchPrev');
+    var nextBtn = document.getElementById('pageSearchNext');
+    var input = document.getElementById('pageSearchInput');
+
+    if (btn) btn.addEventListener('click', runSearch);
+    if (input) {
+      input.addEventListener('keydown', function(e) {
+        if (e.key === 'Enter') {
+          e.preventDefault();
+          runSearch();
+        }
+      });
+    }
+    if (prevBtn) {
+      prevBtn.addEventListener('click', function() {
+        if (matches.length > 0) jumpToMatch(currentIndex - 1);
+      });
+    }
+    if (nextBtn) {
+      nextBtn.addEventListener('click', function() {
+        if (matches.length > 0) jumpToMatch(currentIndex + 1);
+      });
+    }
+  })();
+  </script>
+  
+  <div class="footer-inner">
+    <div>Paid for by <a href="https://www.fec.gov/data/committee/C00885376/" target="_blank" rel="noopener noreferrer">MS RAND for PRESIDENT</a> &bull; FEC #C00885376 &bull; Copyright Rachel Lydia Rand 1999–2026</div>
+    <div class="footer-links">
+      <a href="briefings.html">Briefings</a> &bull;
+      <a href="main-site.html">Main Site</a> &bull;
+      <a href="bookReport.html">Book Reports</a> &bull;
+      <a href="jokes.html">Jokes</a> &bull;
+      <a href="/music/">/music</a> &bull;
+      <a href="/miri/">/miri</a>
+      <a class="footer-contribute-pill" href="contribute.html">Contribute</a>
+    </div>
+  </div>
+</footer>
 
 </body>
 </html>
