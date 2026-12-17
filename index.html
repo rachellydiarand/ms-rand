@@ -1,755 +1,666 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-	<meta charset="utf-8">
-	<title>MS Rand for President</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Home of U.S. Presidential Candidate Rachel Lydia Rands 27 year old music and political blog.">
+<meta name="keywords" content="MS RAND, Rachel Lydia Rand, MS RAND for PRESIDENT, FEC C00885376, Portland Oregon">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
+<title>Ms RAND | Landing</title>
+<style>
+  :root {
+    --bg-page: #f4f6f9;
+    --bg-card: #ffffff;
+    --primary: #1a2530;
+    --accent: #2c3e50;
+    --accent-hover: #1a2530;
+    --contrib-bg: #1e4620;
+    --contrib-hover: #143216;
+    --text-main: #222222;
+    --text-muted: #555555;
+    --border: #d0d7de;
+  }
 
-	<meta name="description" content="Home of MS RAND for President.  Rachel Lydia Rand's 27 year old blog.  Music, Engineering, Apps, Games, Life Hacks, Presidential Politics.  Formerly DotTrombone.com....">
-	<meta name="keywords" content="MS Rand for President, FEC, RAND FEC, Senate, President, US Senate, US President, Portland Oregon, dj4, for, u111, Dot Trombone, Jeff Merkley">
-	<meta name="author" content="Rachel Lydia Rand">
+  * {
+    box-sizing: border-box;
+  }
 
-	<meta name="viewport" content="initial-scale=1.0, maximum-scale=1.0, width=device-width, user-scalable=no">
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: var(--text-main);
+    background-color: var(--bg-page);
+    line-height: 1.6;
+    font-size: 16px;
+    margin: 0;
+    padding: 0 0 84px 0;
+  }
 
-	<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
-	<meta http-equiv="Pragma" content="no-cache" />
-	<meta http-equiv="Expires" content="0" />
+  nav.top-nav {
+    background-color: var(--primary);
+    color: #ffffff;
+    padding: 12px 16px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+  }
 
-	<link rel="icon" href="favicon.ico?" type="image/x-icon"></link>
-	
-	<link rel="stylesheet" type="text/css" href="clients.css?v=26"></link>
-		
-	
-	<script type="text/javascript" src="/code/js/reversePostOrder.js"></script>
-	<script type="text/javascript" src="/code/js/rachel_lydia_rand_707.js"></script>
-	
-	<script type="text/javascript">
-		function contructorFunction() {
-			var buttons = document.getElementsByClassName("doingGoodOnPolesButton");
-			for(var a = 0; a < buttons.length; a++) {
-				buttons[a].addEventListener('click', nextDoingGoodOnThePoles);
-				buttons[a].addEventListener('touchup', nextDoingGoodOnThePoles);
-			}
-		}
-		function sidebarClick(n) {
-			if(n == 'home') {
-				window.document.location.href = "#rachel";
-			}
-			if(n == 'top') {
-				scrollTo(0, 0);
-			}
-			if(n == 'menu') {
-				var elem = document.getElementById("menu");
-				elem.scrollIntoView('smooth');
-			}
-			if(n == 'hotWater') {
-				var elem = document.getElementById("hotWater");
-				elem.scrollIntoView('smooth');
-			}
-		}
-		function toggleVisibility(id) {
-			var elem = document.getElementById(id);
-			if(elem.style.display == 'none') {
-				elem.style.display = 'block';
-			}
-			else {
-				elem.style.display = 'none';
-			}
-		}
-		function copySiteUrlToClipboard() {
-			try {
-				navigator.clipboard.writeText("https://rachellydiarand.github.io/ms-rand");
-				alert("Site link copied to clipboard! SHARE IT!");
-			} catch (err) {
-				alert(err);
-			}
-				
-		}
-		function nextDoingGoodOnThePoles(e) {
-			//console.log(e.target.parentElement);//.parentNode.style);
-			var t = e.target;
-			var elem = t.parentElement;
-			var buttons = document.getElementsByClassName("doingGoodOnPolesButton");
-			for(var a = 0; a < buttons.length; a++) {
-				console.log(a);
-				if(buttons[a] == t) {
-					if(a == buttons.length - 1) {
-						elem = buttons[0].parentElement;
-					}
-					else {
-						elem = buttons[a + 1].parentElement;
-					}
-				}
-			}
-			elem.scrollIntoView('smooth');			
-		}
-	</script>
-	
+  .nav-inner {
+    max-width: 920px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .brand-group {
+    /*display: flex;
+    flex-direction: column;*/
+  }
+
+  .brand {
+    display: inline-block;
+    font-weight: 700;
+    font-size: 16.5px;
+    letter-spacing: 0.03em;
+    color: #ffffff;
+    text-decoration: none;
+    line-height: 1.2;
+  }
+
+  a.header-contribute-pill {
+    display: inline-block;
+    background-color: var(--contrib-bg);
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 12px;
+    padding: 3px 10px;
+    border-radius: 999px;
+    border: 1px solid #2f6b32;
+    text-decoration: none;
+    margin-left: 2px;    
+    line-height: 1.2;
+  }
+
+  a.header-contribute-pill:hover {
+    background-color: var(--contrib-hover);
+    text-decoration: none;
+  }
+
+  .fec-sublink {
+    font-size: 11.5px;
+    color: #cbd5e1;
+    text-decoration: none;
+    margin-top: 2px;
+  }
+
+  .fec-sublink:hover {
+    color: #ffffff;
+    text-decoration: underline;
+  }
+
+  .nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .nav-links a {
+    color: #e2e8f0;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 5px 10px;
+    border-radius: 4px;
+  }
+
+  .nav-links a:hover,
+  .nav-links a.active {
+    background-color: rgba(255, 255, 255, 0.16);
+    color: #ffffff;
+  }
+
+  .nav-links a.nav-contribute {
+    background-color: var(--contrib-bg);
+    color: #ffffff;
+    font-weight: 600;
+  }
+
+  .nav-links a.nav-contribute:hover {
+    background-color: var(--contrib-hover);
+  }
+
+  /* Contribution Callout Banner */
+  .contrib-banner {
+    background-color: #eef5ee;
+    border-bottom: 1px solid #c3dcc3;
+    padding: 12px 16px;
+  }
+
+  .contrib-inner {
+    max-width: 920px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .contrib-text {
+    font-size: 14.5px;
+    color: #1a331b;
+    margin: 0;
+  }
+
+  .contrib-text strong {
+    color: #143216;
+  }
+
+  .btn-contrib {
+    display: inline-block;
+    background-color: var(--contrib-bg);
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: 5px;
+    white-space: nowrap;
+  }
+
+  .btn-contrib:hover {
+    background-color: var(--contrib-hover);
+  }
+
+  main {
+    max-width: 920px;
+    margin: 26px auto 32px auto;
+    padding: 0 16px;
+  }
+
+  .hero {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 32px 36px;
+    margin-bottom: 28px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 28px;
+  }
+
+  .hero-content {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .profile-photo-box {
+    width: 300px;
+    height: 356px;
+    border: 1px solid #94a3b8;
+    border-radius: 6px;
+    background-color: #f8fafc;
+    overflow: hidden;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #64748b;
+    font-size: 12.5px;
+    padding: 8px;
+  }
+
+  .profile-photo-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .fec-badge {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--accent);
+    background-color: #eef2f6;
+    padding: 4px 10px;
+    border-radius: 4px;
+    margin-bottom: 12px;
+    text-decoration: none;
+  }
+
+  .fec-badge:hover {
+    background-color: #e2e8f0;
+    text-decoration: underline;
+  }
+
+  .hero h1 {
+    font-size: 29px;
+    color: var(--primary);
+    margin: 0 0 10px 0;
+    line-height: 1.25;
+  }
+
+  .hero-lead {
+    font-size: 16.5px;
+    color: #333333;
+    margin: 0 0 20px 0;
+  }
+
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .btn {
+    display: inline-block;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 10px 18px;
+    border-radius: 5px;
+    border: 1px solid var(--accent);
+  }
+
+  .btn-primary {
+    background-color: var(--accent);
+    color: #ffffff;
+  }
+
+  .btn-primary:hover {
+    background-color: var(--accent-hover);
+  }
+
+  .btn-secondary {
+    background-color: #ffffff;
+    color: var(--accent);
+  }
+
+  .btn-secondary:hover {
+    background-color: #f0f4f8;
+  }
+
+  .section-header {
+    margin: 32px 0 14px 0;
+  }
+
+  .section-header h2 {
+    font-size: 20px;
+    color: var(--primary);
+    margin: 0 0 4px 0;
+  }
+
+  .section-header p {
+    font-size: 14.5px;
+    color: var(--text-muted);
+    margin: 0;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 18px;
+    margin-bottom: 28px;
+  }
+
+  .card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 22px 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.03);
+  }
+
+  .card-tag {
+    font-size: 11.5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+    margin-bottom: 6px;
+  }
+
+  .card h3 {
+    font-size: 18px;
+    color: var(--primary);
+    margin: 0 0 8px 0;
+  }
+
+  .card p {
+    font-size: 14.5px;
+    color: #444444;
+    margin: 0 0 16px 0;
+  }
+
+  .card-link {
+    font-size: 14.5px;
+    font-weight: 600;
+    color: var(--accent);
+    text-decoration: none;
+  }
+
+  .card-link:hover {
+    text-decoration: underline;
+  }
+
+  .orientation {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: 6px;
+    padding: 20px 24px;
+    margin-top: 14px;
+  }
+
+  .orientation h3 {
+    font-size: 16.5px;
+    color: var(--primary);
+    margin: 0 0 8px 0;
+  }
+
+  .orientation p {
+    font-size: 14.5px;
+    color: #444444;
+    margin: 0 0 10px 0;
+  }
+
+  .orientation p:last-child {
+    margin-bottom: 0;
+  }
+
+  .orientation a {
+    color: var(--accent);
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .orientation a:hover {
+    text-decoration: underline;
+  }
+
+  .earnings-breakdown {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 10px 0 12px 0;
+  }
+
+  .earnings-pill {
+    font-size: 13px;
+    background-color: #f1f5f9;
+    border: 1px solid #cbd5e1;
+    color: var(--primary);
+    padding: 4px 10px;
+    border-radius: 4px;
+  }
+
+  .earnings-pill strong {
+    color: var(--accent);
+  }
+
+  /* Search Highlight Class */
+  .search-highlight {
+    background-color: #fef08a;
+    color: #111111;
+    padding: 0 2px;
+    border-radius: 2px;
+  }
+
+  .search-highlight.active-match {
+    background-color: #f97316;
+    color: #ffffff;
+  }
+
+  /* Fixed Bottom Legal, Search & Navigation Footer */
+  footer.fixed-footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 95;
+    background-color: var(--primary);
+    color: #e2e8f0;
+    border-top: 1px solid #334155;
+    padding: 9px 16px;
+    font-size: 12.5px;
+    box-shadow: 0 -2px 6px rgba(0, 0, 0, 0.14);
+  }
+
+  .footer-search-row {
+    max-width: 920px;
+    margin: 0 auto 8px auto;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #334155;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .footer-search-row label {
+    font-size: 12.5px;
+    font-weight: 600;
+    color: #ffffff;
+  }
+
+  .footer-search-row input[type="text"] {
+    padding: 4px 8px;
+    font-size: 13.5px;
+    background-color: #ffffff;
+    color: #111111;
+    border: 1px solid #64748b;
+    border-radius: 4px;
+    min-width: 160px;
+    flex: 1;
+  }
+
+  .footer-search-row button {
+    padding: 4px 10px;
+    font-size: 12.5px;
+    font-weight: 600;
+    background-color: #334155;
+    color: #ffffff;
+    border: 1px solid #475569;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+
+  .footer-search-row button:hover {
+    background-color: #475569;
+  }
+
+  .search-status {
+    font-size: 12px;
+    color: #cbd5e1;
+    min-width: 60px;
+  }
+
+  .footer-inner {
+    max-width: 920px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+
+  footer.fixed-footer a {
+    color: #e2e8f0;
+    text-decoration: none;
+  }
+
+  footer.fixed-footer a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+  }
+
+  footer.fixed-footer a.footer-contribute-pill {
+    display: inline-block;
+    background-color: var(--contrib-bg);
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 12px;
+    padding: 3px 10px;
+    border-radius: 999px;
+    border: 1px solid #2f6b32;
+    text-decoration: none;
+    margin-left: 2px;
+  }
+
+  
+  footer.fixed-footer a.footer-contribute-pill:hover {
+    background-color: var(--contrib-hover);
+    text-decoration: none;
+  }  
+
+  .highlight {
+    background-color: yellow;
+    padding: 0 4px;
+  }
+
+  .highlightRed {
+    background-color: red;
+    color: white;
+    padding: 0 4px;
+  }
+
+  .highlightDark {
+    background-color: yellow;
+    color: black !important;
+    padding: 0 4px;
+  }
+
+  .green {
+    background-color: green;
+    color: white;
+    padding: 0 4px;
+  }
+
+  @media (max-width: 640px) {
+    body {
+      padding-bottom: 116px;
+    }
+    .hero {
+      flex-direction: column-reverse;
+      padding: 24px 20px;
+    }
+    .profile-photo-box {
+      width: 132px;
+      height: 162px;
+    }
+    .hero h1 {
+      font-size: 24px;
+    }
+    .nav-inner {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+    .contrib-inner {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  }
+</style>
 </head>
+<body>
 
-<body class="consolas">
-
-<h1>MS Rand for President</h1>
-
-<hr>
-<br>
-<a target="_rlr" href="/ms-rand/images2/fec-ms-rand-2024-10-08_after_hours.jpg"><img src="/ms-rand/images2/fec-ms-rand-2024-10-08_after_hours_rlrx-300x168.jpg" class="imageBorder" /></a>
-
-
-<hr>
-<br>
+<nav class="top-nav" aria-label="Primary Navigation">
+  <div class="nav-inner">
+    <div class="brand-group">
+      <a class="brand" href="index.html">RACHEL LYDIA RAND</a>  &nbsp; <a class="header-contribute-pill" href="contribute.html">Contribute</a>
+      <!-- <a class="fec-sublink" href="https://www.fec.gov/data/committee/C00885376/" target="_blank" rel="noopener noreferrer">Principal Campaign Committee: MS RAND for PRESIDENT &bull; FEC #C00885376</a>-->
+    </div>
+      </div>
+</nav>
 
 
-<div class="indentedDark"><br>
-<h4>2026-12-04 &nbsp;&nbsp;&nbsp;23:10:31 PM</h4>
-<a target="_rlr" href="images2/IMG20261204225649.jpg"><img src="images2/IMG20261204225649_rlrx-300x135.jpg" class="imageBorder" /></a>
-<br /><br />
-<a target="_rlr" href="images2/IMG20261204225657.jpg"><img src="images2/IMG20261204225657_rlrx-300x135.jpg" class="imageBorder" /></a>
-<br /><br />
-<a target="_rlr" href="images2/IMG20261204225722.jpg"><img src="images2/IMG20261204225722_rlrx-300x135.jpg" class="imageBorder" /></a>
+
+<main id="main-content">
+
+  <section class="hero" style="display: block;">
+    <!-- <a class="fec-badge" href="briefings.html">&larr; Back to Briefings Directory</a> -->
+    <h1>Directory</h1>
+    <p class="hero-lead" style="margin-bottom: 0;">
+      <span class="highlight"><b>Click on my name in the header to come back here!</b></span>
+    </p>
+    <p>* pages on this website may need a manual "refresh" to display the most current content</p>
+  </section>
+
+  <div class="card" style="margin-bottom: 24px;">
+    <div>
+      <!--<div class="card-tag">Section Category</div>
+      <h3>Section Heading</h3>-->
+      I. <a href="main-site.html">Current Research Site/Page</a><br>
+      II. <a href="index-wasted-vote-paradox-2026-08-18.html">Last Research Site/Page</a><br>
+      III. <a href="/miri">Miri</a><br>
+      IV. <a href="https://fec.gov">FEC.gov</a><br>
+      V. <a href="/music">My Music</a><br>
+      VI. <a href="https://github.com/rachellydiarand">My Code Repository</a> (just the current batch)<br>
+      VII. <a href="jokes.html">My Jokes</a><br>
+      VIII. <a href="bookReport.html">My Book Reports</a><br>
+    </div>
+  </div>
+
+  <div class="card" style="margin-bottom: 24px;">
+    <div>
+      <!-- <div class="card-tag">Section Category</div>-->
+      <h3>Recent News/Info</h3>
+
+      <div id="posts">
+        <!-- log -->
+
+<div class='post'>
+<h4>2026-12-16 &nbsp;&nbsp;&nbsp;19:34:40 PM</h4>
+<a target="_rlr" href="images2/IMG20261216024804.jpg"><img src="images2/IMG20261216024804_rlrx-300x666.jpg" class="imageBorder" /></a>
 <br /><br />
 <br />
 
-<div id="posts">
 
-<!-- log -->
-
-<div class='post'>
-<h4>2026-12-12 &nbsp;&nbsp;&nbsp;15:51:21 PM</h4>
-<a target="_rlr" href="images2/Screenshot_2026-12-12-15-49-01-17_3aea4af51f236e4932235fdada7d1643.jpg"><img src="images2/Screenshot_2026-12-12-15-49-01-17_3aea4af51f236e4932235fdada7d1643_rlrx-300x666.jpg" class="imageBorder" /></a>
-<br /><br />
-<a target="_rlr" href="images2/Screenshot_2026-12-12-15-49-50-73_3aea4af51f236e4932235fdada7d1643.jpg"><img src="images2/Screenshot_2026-12-12-15-49-50-73_3aea4af51f236e4932235fdada7d1643_rlrx-300x666.jpg" class="imageBorder" /></a>
-<br /><br />
-<br />
-
-
-</div>
-
-<div class='post'>
-<h4>2026-12-10 &nbsp;&nbsp;&nbsp;17:45:50 PM</h4>
-"I'm an engineer, not a protest rally leader." - Rachel Lydia Rand (MS RAND)
-<br>
-
-<br></div>
-
-<div class='post'>
-<h4>2026-12-10 &nbsp;&nbsp;&nbsp;16:44:17 PM</h4>
-I am the boss of my organization, MS RAND FOR PRESIDENT (FEC #C00885376).  I'm 55 years old.  I do not work for other people anymore.  I'd hire employees if I could, but without contributions, it's impossible.  I do the biggest outreach I can with what I have.  And I'm fairly hostile because of all the low pay and no support.
-<br>
-
-<br>
-In other words....
-<br>
-
-<br>
-I'm 55, not 35.  I've been around.  I know what I'm doing.
-<br>
-
-<br>
-
-<br>
-<b>Rachel Lydia Rand</b>
-<br>
-President
-<br>
-Ms RAND
-<br>
-<i>for</i> President
-<br>
-
-<br>
-<hr>
-<br></div>
-
-<div class='post'>
-<h4>2026-12-10 &nbsp;&nbsp;&nbsp;11:51:58 AM</h4>
-Every city has a river for wastewater.
-<br>
-
-<br>
-Every river is headed back to the ocean and therefore can have a dam built on it for hydroelectricity.
-<br>
-
-<br>
-These modern dams and bridges were mostly built at the same time and a lot of them are over 100 years old now.
-<br>
-
-<br>
-Population is declining and so are our natural resources.  Reports may say there are plenty of resources out there still but are they recoverable with the population and resources we currently have?  And for how long?
-<br>
-
-<br>
-Sting has a lyric from his album "Soul Cages":
-<br>
-
-<br>
-"What good is a used up world
-<br>
-and how can it be worth having?"
-<br>
-
-<br>
-And then he reportedly had 6 children.
-<br>
-
-<br>
-Politics is a scary business and anyone who has a family is likely not going to be as fearless as me.  Anyone who criticizes me for not taking risks really doesn't understand me at all.
-<br>
-
-<br>
-----
-<br>
-
-<br>
-OK, now the "message":
-<br>
-
-<br>
-MS RAND: "If you think this immigration thing we have going on with the 'mexicans' and ICE/DHS is a problem, I advise you to start thinking more local."
-<br>
-
-<br>
-If these dams fail, or when they fail, and WHERE they fail, it'll cause at least some level of PANIC.  And that will naturally lead to people fleeing the broken metro areas to other metro areas.
-<br>
-
-<br>
-And that becomes like the Parker Brothers board game "RISK".  It has a map of countries around the world with the US divided into like 5 pieces.  You tend to put lots of armies on one country you own and then attack countries around it.  If you win, you move your armies in and then amass more and more armies.
-<br>
-
-<br>
-If you think like that, you can easily see that one metro area fleeing into another metro area because their original metro areas infrastructure is totally smashed, causes a COMPOUNDING problem.
-<br>
-
-<br>
-The older you are, the less you'll have to deal with this reality.  So getting through to young people is critical as is, in my opinion, teaching them about this place that they will be inheriting.  I personally think the smashed reality is going to be just as good as what we have now, but life will be different.
-<br>
-
-<br>
-I'd say that we will be prioritizing replacing SOME bridges and not others.  We'll want to compeletly destroy some overpasses and turn some freeway places into stoplights with warning signs well in advance.  I'm expecting that freeways will stop paving a lot of the lanes to the right which will create large, poorly maintained, shoulders.
-<br>
-
-<br>
-I hope you can see from my writing how this "tipping point" of population decline works.  Not only how it will play out but that the tipping point is inevitable.  The only way to really avoid it is to prioritize a few cities around the planet for the young people with the intent of rebuilding them to be like the world we have been living in for the last 80 years.
-<br>
-
-<br>
-I don't have enough facts to know all the details, but I love studing this stuff and want YOUR SUPPORT (even $20, don't think that it doesn't help), so that I can get access to better information about all the details.  I'm an engineer and have tons of experience on all sides of this to help out and guide.  I know what suffering and starvation are.  Cold.  Tired.  Excited.  Victim.
-<br>
-
-<br>
-Forget my transfemininity for a minute.  I can't live with myself any other way.  I thought this country was based on freedom, right?
-<br>
-
-<br>
-Of course we need young people to do this work.  It's your world!  Right now it's still pretty new and amazing.  It'll degrade fairly quickly though.  If population is low enough, there will be lots of extra homes and gadgets laying around.  Right?  That's not a bad thing, right?
-<br>
-
-<br>
-All these houses around here are mostly 100+ years old anyway.  Don't get the idea that they built this in the 90's!  These people may talk a tough game about working and all, but at one time in 1920 the tractors were moving down the block, row by row, building massive basement foundations for 2,000+sqft homes.  And installing electricity, and sidewalks, and bridges, and dams.
-<br>
-
-<br>
-That obviously is not what is going on now, right?  Don't let these people fool you!
-<br>
-
-<br>
-MS RAND
-<br>
-for President
-<br>
-again....
-<br>
-
-<br>
-
-<br>
-"Oh, that's just a bridge under the water now...." - Ms. RAND
-<br>
-
-<br>
-
-<br>
-
-<br>
-
-<br></div>
-
-
-
-
-<!-- end log -->
-
-
-
-</div>
-
-
-
-
-<br></div>
-<br>
-
-
-<hr>
-<br>
-
-
-<a target="_rlr" href="/ms-rand/images2/fec-president-rand-IMG20260723041133.jpg"><img src="/ms-rand/images2/fec-president-rand-IMG20260723041133_rlrx-300x135.jpg" class="imageBorder" /></a><br>
-
-<hr>
-<br>
-<div class="contributionFormLink"><a href="ms-rand-contribution-form.html" class="contributionFormHyperlink">Contribution Form</a></div><br>
-<br><i> * All Federal Election Commission "Principle Candidate Committees" function as publically disclosed non-profits via FEC Financial Reporting.  Even LLCs.</i><br><br>
-
-Search FEC.gov <i>for</i>: "president rand"<br><br>
-
-<hr>
-<br>
-
-<div class="indentedDark"><br>
-<i>* I can only pay myself $61,000/year on campaign contributions.  And once I lose an election, I can't even do that.  Of course that is terrorizing for me. - Rachel</i><br><br>
-</div><br>
-
-<hr>
-<br>
-
-"You humans have been working pretty hard.<br>
-Why don't you take a couple generations off?" - Capt. <i>> Zzz</i><br>
-
-<br>
-<hr>
-<br>
-
-<a href="main-site.html">ENTER MAIN SITE</a> <span class="highlight">( my extensive platform and research is [ usually ] here )</span><br>
-
-<br>
-<hr>
-<br>
-
-<a href="jokes.html">JOKES</a> ( new jokes [ usually ] here )<br>
-
-<br>
-<hr>
-<br>
-
-<a href="bookReport.html">BOOK REPORTS</a><br>
-
-<br>
-<hr>
-<br>
-
-
-
-<h2>Q: Why am I posting my name all over town?</h2>
-<h4>2026-08-20 &nbsp;&nbsp;&nbsp;16:46:50 PM</h4>
-These two screenshots from an NPR All Things Considered interview (apparently) sum up the high level view of my politics:
-<br>
-
-<br>
-<a target="_rlr" href="/ms-rand/images2/fec-ms-rand-NPR-All-Things-Considered-capitalism-population-decline-1-of-2.jpg"><img src="/ms-rand/images2/fec-ms-rand-NPR-All-Things-Considered-capitalism-population-decline-1-of-2_rlrx-300x114.jpg" class="imageBorder" /></a>
-<br>
-
-<br>
-<a target="_rlr" href="/ms-rand/images2/fec-ms-rand-NPR-All-Things-Considered-capitalism-population-decline-2-of-2.jpg"><img src="/ms-rand/images2/fec-ms-rand-NPR-All-Things-Considered-capitalism-population-decline-2-of-2_rlrx-300x153.jpg" class="imageBorder" /></a>
-<br>
-
-<br>
-I believe in an inevitable "tipping-point" in population decline.  A point where we will have to massively, and fairly suddenly, ramp down new construction to a trickle concentrating our work efforts on food, clothing and cleaning/hygeine products.
-<br>
-
-<br>
-The fact is that humans have built tremendous amounts of stuff.  Way, way beyond the pyramids, right?  Someday humans may be looking at all this wondering where it all came from and how.
-<br>
-
-<br>
-Our much smaller youth populations will inherit a world filled with so many used devices and housing that there will be hardly any need to create brand new stuff.  We will not have this problem that people fear of the smaller population of young people not being able to care for the older people.  Because they will not be busy building new sports stadiums, office buildings, hot tubs, hotels, hospital expansion wings, freeway expansions, etc....
-<br>
-
-<br>
-That's the way I see it.
-<br>
-That is what I'm running on.
-<br>
-I want my platform to be heard.
-<br>
-That's why I'm posting on the streets.
-<br>
-
-<br>
-"Seeing is believing, not hearing." - Teri Garr in <i>Oh, GOD!</i>
-<br>
-
-<br>
-"Digital can be gone in a microsecond.
-<br>
-Paper not so much.
-<br>
-Get a shredding company!" - MS RAND
-<br>
-
-<br>
-"The office assistant is
-<br>
-in the office today.
-<br>
-Ask the CAT!" - <i>Michelle</i>
-<br>
-
-<br>
-
-<br>
-
-<br>
-
-<br>
-
-<b>Rachel Lydia Rand</b><br>
-President<br>
-MS RAND <i>for</i> PRESIDENT<br>
-
-<br>
-
-<hr>
-<br>
-
-<span class="highlight"><a href="main-site.html">ENTER MAIN SITE</a></span> ( my extensive platform and research is [ usually ] here )<br>
-
-<br>
-
-<hr>
-<br>
-
-<b>Q: Why vote for Jeff Merkley?</b><br>
-<br>
-A: He's proven to bring federal money to Oregon to create jobs.  Like mine.<br>
-<br>
-<b>Q: Why vote for MS RAND?</b><br>
-<br>
-A: She's got massive skills and her population/industrialism decline platform is what we need at this point in history.  And she can be massively fun.<br>
-<br>
-
-
-
-<br>
-
-<hr>
-<br>
-
-<a target="_rlr" href="/ms-rand/images2/fec-ms-rand-moth_picture_viewer_image_paste_2026-08-19_18_57_56.jpg"><img src="/ms-rand/images2/fec-ms-rand-moth_picture_viewer_image_paste_2026-08-19_18_57_56_rlrx-300x268.jpg" class="imageBorder" /></a><br>
-<br>
-Oh?  Not serious?  Satirical?  Uh....<br><br>
-
-( maybe I should raise a billion dollars to mail out some flyers like President Trump did in 2024?  I can only get there from where I am now. )<br>
-<br>
-
-<a target="_rlr" href="/ms-rand/images2/fec-ms-rand-moth_picture_viewer_image_paste_2026-08-19_18_54_11.jpg"><img src="/ms-rand/images2/fec-ms-rand-moth_picture_viewer_image_paste_2026-08-19_18_54_11_rlrx-300x289.jpg" class="imageBorder" /></a>
-
-<a target="_rlr" href="/ms-rand/images2/fec-president-rand-Oregon-2024-Democratic-Primary-Election.jpg"><img src="/ms-rand/images2/fec-president-rand-Oregon-2024-Democratic-Primary-Election_rlrx-300x278.jpg" class="imageBorder" /></a>
-
-<a target="_rlr" href="/ms-rand/images2/fec-president-rand-Oregon-2020-Democratic-Primary-Election.jpg"><img src="/ms-rand/images2/fec-president-rand-Oregon-2020-Democratic-Primary-Election_rlrx-300x297.jpg" class="imageBorder" /></a>
-
-<a target="_rlr" href="/ms-rand/images2/fec-president-rand-Oregon-2018-Democratic-Primary-Election.jpg"><img src="/ms-rand/images2/fec-president-rand-Oregon-2018-Democratic-Primary-Election_rlrx-300x256.jpg" class="imageBorder" /></a><br>
-<br>
-No one ever called me "Charles".  Not even my parents.<br>
-<br>
-
-<a target="_rlr" href="/ms-rand/images2/fec-president-rand-moth_picture_viewer_image_paste_2026-07-23_23_43_35.jpg"><img src="/ms-rand/images2/fec-president-rand-moth_picture_viewer_image_paste_2026-07-23_23_43_35_rlrx-300x226.jpg" class="imageBorder" /></a>
-
-<a target="_rlr" href="/ms-rand/images2/fec-president-rand-rachel_lydia_rand_2018_850.jpg"><img src="/ms-rand/images2/fec-president-rand-rachel_lydia_rand_2018_850_rlrx-300x113.jpg" class="imageBorder" /></a><br>
-
-<br>
-
-<a target="_rlr" href="/ms-rand/images2/FEC-RAND-SEARCH.jpg"><img src="/ms-rand/images2/fec-ms-rand-FEC-RAND-SEARCH_rlrx-300x666.jpg" class="imageBorder" /></a>
-
-<a target="_rlr" href="/ms-rand/images2/fec-president-rand-rachel_lydia_rand_2024_taxes.jpg"><img src="/ms-rand/images2/fec-president-rand-rachel_lydia_rand_2024_taxes_rlrx-300x707.jpg" class="imageBorder" /></a><br>
-
-<br>
-
-* My SSA earnings record clearly shows my 7 year career transition from jazz trombonist to software programmer based in engineering math.  I would have had a more financially lucrative software career if I had taken on school debt and/or not focused so much on math.  The languages I picked were not all that long lasting but I did AMAZING software work for EVs, ERP systems, CNC hardware with scales and pumps, museums, educational games, website synthesizers.  I've been blogging for 27 years with over 100 solo instrumental music composition/recordings and 12+ apps.<br>
-<br>
-
-
-
-
-
-<div class='post'>
-<h4>2026-08-18 &nbsp;&nbsp;&nbsp;04:30:54 AM</h4>
-<b>1.</b> <span class="highlight"><b>People complain about money in politics.</b></span>  Complain about the state of the world.  Complain about President Trump.  Complain that nothing can be done.  Yet they continue to vote for the same status quo politicians.
-<br>
-
-<br>
-<b>2.</b> I've been running as an alternative to all of that, massively for 12 years.  On the Democratic Primary ballot 3x for US Rep.  An official FEC Qualified Canidate 3x, one of them for US President, one of only 14 US Democratic Party Candidates for President in 2024 who passed the FEC $5,000 Threshold to become a presidential candidate.  Yet no one will officially contribute to me or buy one of my books.  I've been blogging for 27 years with 100+ instrumental music compositions with me playing a dozen musical instruments and all anyone wants is singer songwriter music and to go pay to see a concert through the ticket gate to hear an amplified guitarist.  I've mailed tens of thousands of people.  Ultra-famous people.  News people.  Ordinary citizens.  Intel C-Suite.  PACs like Home Depot PAC and UNIVERSAL/CNBC PAC.  Army Corps of Engineers.  Kroger.  No one will even buy one of my books or make any donation/contribution to me at all.  I mailed my press release on what really happened with me, Biden and Harris in 2024 to the President of NPR.  No repsonse.  I'm an amazing software engineer and no one will even buy my arcade game for $1.
-<br>
-
-<br>
-<b>3.</b> What are people protecting?  Why are they so scared?  They try to tell me that I'm the weak one.  To blame me for all of this.  Blame my transfemininity or whatever it is.  Like it's all my fault.
-<br>
-
-<br>
-
-<br>
-
-<br>
-<a target="_rlr" href="/ms-rand/images2/ms-rand-why-people-vote-status-quo.jpg"><img src="/ms-rand/images2/ms-rand-why-people-vote-status-quo_rlrx-300x666.jpg" class="imageBorder" /></a>
-<br>
-
-</div>
-
-
-<br>
-<hr>
-<br>
-
-<a href="main-site.html">ENTER MAIN SITE</a> ( my extensive platform and research is [ usually ] here )<br>
-
-<br>
-<br>
-
-<hr>
-<br>
-
-<div id="xposts">
-
-
-
-<div class='post'>
-<h4>2026-08-19 &nbsp;&nbsp;&nbsp;19:46:52 PM</h4>
-These are the 14 Democratic Party Candidates for U.S. President in 2024 who passed the $5,000 FEC threshold to become a candidate ( ordered by "receips/contributions" ):
-<br>
-
-<br>
-<a target="_rlr" href="/ms-rand/images2/fec-ms-rand-FEC-DEM-Presidential-Candidates-in-2024.jpg"><img src="/ms-rand/images2/fec-ms-rand-FEC-DEM-Presidential-Candidates-in-2024_rlrx-300x208.jpg" class="imageBorder" /></a>
-<br>
-<br>
-* Dean Phillips came in 3<sup>rd</sup> with his nearly $6,000,000 "loan from candidate".  Apparently he spent all the money, so that is some skin in the game in my opinion.<br>
-
-<br>
-<a target="_rlr" href="/ms-rand/images2/fec-ms-rand-other-13-2024-dem-pres-candidates-with-ai-mistakes.jpg"><img src="/ms-rand/images2/fec-ms-rand-other-13-2024-dem-pres-candidates-with-ai-mistakes_rlrx-300x463.jpg" class="imageBorder" /></a>
-<br>
-
-<br>
-Here is my full interactive report on the 2024 U.S. Presidential race:
-<br>
-
-<br>
-<a target="candidates" href="candidates.html">2024 U.S. Presidential Election</a>, analysis programming with links to FEC.gov and others by <i>Rachel Lydia Rand</i>
-<br>
-
-<br>
-** I don't know what these other candidates do with their free time, but let me tell you what.  I have been massively working on this project since 2003 and really my whole life.  A lot goes into this kind of thing.  I'm certainly not an afterthought satirical candidate just because I'm enjoying inserting a little humor into this.  Afterall, how are you supposed to reach people at all without a little humor?
-<br>
-
-<br>
-<b>Rachel Lydia Rand</b>
-<br>
-President
-<br>
-MS Rand <i>for</i> President
-<br>
-
-<br>
-<a target="theDot" href="https://en.wikipedia.org/wiki/The_Dot_(book)">The Dot</a>
-<br>
-
-<br>
-My first software programming job was for Fablevision.  My first true solo CD music effort was "The Next Dot" which I made April 2001.  It's kinda the same old story of artistic evolution.  Or product evolution.  Iteration.
-<br>
-
-<br>
-
-<br>
-I have officially run in 3 democratic party primary federal elections and once as an offical FEC certified presidential candidate who lost the Deomcratic National Convention.  Don't be fooled.  ALL PRESDIENTIAL CANDIDATES ARE ESSENTIALLY WRITE-IN CANDIDATES.  You cannot pay a fee to get on the primary ballot for U.S. President like you can for the U.S. House or Senate.  That's how it works.  Contact the Secretary of State Elections Division if you want to verify how it works.
-<br>
-
-<br>
-I have been in 4 offical Democratic Primary Elections.  I am now a registered Republican.  I always declared that I was a centrist politician.  This population and industrialism decline is serious business that transcends these political parties.  In my opinion, I have earned respect with the Dems.  They were the ones who have not contributed to me.  And I was severely character assassinated in June 2024 and Auguest 2024.  Horrific events.
-<br>
-
-<br>
-We're in this together folks.  The Planet Earth Business.
-<br>
-
-<br></div>
-
-<div class='post'>
-<h4>2026-08-19 &nbsp;&nbsp;&nbsp;01:40:37 AM</h4>
-Good morning!
-<br>
-
-<br>
-Um, campaigning can be a colossal waste of time.  That's why I do so much platform development on my website.  If you are not prepared to do the job itself, what is the point?  ( I'm obviously into EXECUTIVE LEVEL politics and even then it's extremely intellectual and not your average "let's make a deal" type of political leadership.  The main site links to a bunch of information about me on that topic. )
-<br>
-
-<br>
-Politics is complicated though.  Everyone would do it different, so people are extra critical and can be crazy mean to candidates.  You do learn quite a bit from doing consistent campaigning.
+This is the first publish of the new nav with the <u>Directory</u> landing page.  I think this navigation is going to be the best for all devices going forward.
 <br>
 
 <br>
 <i>Rachel</i>
 <br>
 
-<br>
-** Think of capitalism like this: If there are two people but only enough food for one person, it's essentially legal for one person to kill the other person.  That's the true nature of "capitalism".  A capital crime?  I'm not saying I'm entirely against capitalism.  It's just that our late stage industrialism with the "Mandatory Leisure Economy" is getting pretty dang ridiculous and it can't last.  We need this population decline folks or that form of capitalism is going to be common for you younger generations in midlife.
-<br></div>
-
-<div class='post'>
-<h4>2026-08-18 &nbsp;&nbsp;&nbsp;21:48:44 PM</h4>
-<a target="_rlr" href="/ms-rand/images2/ms-rand-the-mandatory-leisure-economy.jpg"><img src="/ms-rand/images2/ms-rand-the-mandatory-leisure-economy_rlrx-300x666.jpg" class="imageBorder" /></a>
-<br /><br />
-<a target="_rlr" href="/ms-rand/images2/fec-ms-rand-the-material-inheritance-of-degrowth.jpg"><img src="/ms-rand/images2/fec-ms-rand-the-material-inheritance-of-degrowth_rlrx-300x666.jpg" class="imageBorder" /></a>
-<br /><br />
-<br />
-
-
-In these two Google AI conversations, I am illustrating that the concept of a smaller population not being able to take care of the larger older class of citizens is incorrect.  A smaller younger generation will inherit massive amounts of structures and the elderly really just needs food and clothing like the rest of us.  Less than 20% of our workforce is dedicated to those right now.
-<br>
-
-<br>
-Much of what society does is based on leisure activities like concerts and sporting events.  Gaming, hotels, travel.  Building new housing for a shrinking population.
-<br>
-
-<br>
-I am proposing ending the rat race as humanity's best option going forward.  Just stop building new buildings almost entirely.  We have enough.  Stop building excessive electronics that may never be used much because of the inevitable demise of our electric dams.
-<br>
-
-<br>
-It's a total restructing of our economy and my father's brother was a high level economist.  My dad fixed the microwaves at the Bell Systems, TCI Cable, the Portland Trailblazers basketball team and the Jerry Lewis MDA Telethon.  And that obviously wasn't about cooking a fish patty, right?
-<br>
-
-<br>
-And I'm used to holding a tuning slide in my hand and coding collision detection that slides while living on the streets.  Under the Space hypodermic Needle which is apparently built with lasers.
-<br></div>
-
-<div class='post'>
-<h4>2026-08-18 &nbsp;&nbsp;&nbsp;20:36:01 PM</h4>
-<a target="_rlr" href="/ms-rand/images2/Screenshot_2026-05-24-02-03-14-92_3aea4af51f236e4932235fdada7d1643.jpg"><img src="/ms-rand/images2/Screenshot_2026-05-24-02-03-14-92_3aea4af51f236e4932235fdada7d1643_rlrx-300x666.jpg" class="imageBorder" /></a>
-<br /><br />
-<a target="_rlr" href="/ms-rand/images2/fec-ms-rand-IMG20260725140330.jpg"><img src="/ms-rand/images2/fec-ms-rand-IMG20260725140330_rlrx-300x135.jpg" class="imageBorder" /></a>
-<br /><br />
-<a target="_rlr" href="/ms-rand/images2/fec-ms-rand-Screenshot_2026-07-26-16-40-29-71_3aea4af51f236e4932235fdada7d1643.jpg"><img src="/ms-rand/images2/fec-ms-rand-Screenshot_2026-07-26-16-40-29-71_3aea4af51f236e4932235fdada7d1643_rlrx-300x666.jpg" class="imageBorder" /></a>
-<br /><br />
-<a target="_rlr" href="/ms-rand/images2/rachel_in_on_bi_polar.jpg"><img src="/ms-rand/images2/rachel_in_on_bi_polar_rlrx-300x595 - Copy.jpg" class="imageBorder" /></a>
-<br /><br />
-<br />
-
-
-I set a letter to the founder/ceo of NPR in the spring.  I've sent Steven Spielberg letters in 2020 and 2025.  Oregon's Intel C-Suite.  I wrote an article on the feasibility of utility grade solar power in 2017 by analyzing the Baldock Solar Array between Tualatin and Wilsonville.
-<br>
-
-<br>
-I know what I am doing and my MS RAND <i>for</i> President company is legitimate.  I've been an offical FEC candidate for US Rep 2x and US President 1x.  To be a strong contender for president in 2028 I need household name recognition, now.  I need to win as a write in against Jeff Merkey for Senate and I'm not even kidding.
-<br>
-
-<br>
-We're going to need to reduce population now.  According to government figures, we are not doing nearly enough.  We need to drop population by having significantly less children.  One child per two women.  At the very least.  That will drop world populaiton to 2 billion by 2100 and by then our bridges and dams throughout the world will be 175 years old.
-<br>
-
-<br>
-We can do this, but it is a massive undertaking.  The alternative is super grim though. At least for about half of humanity.  Please support me and my efforts with this work.
-<br>
-
-<br>
-Sincerely,
-<br>
-<b>Rachel Lydia Rand</b>
-<br>
-Presdient
-<br>
-MS RAND <i>for</i> PRESIDENT
-<br>
-
-<br>
-
-<br></div>
-
-<div class='post'>
-<h4>2026-08-18 &nbsp;&nbsp;&nbsp;20:11:03 PM</h4>
-I read it in Robert Reich's memoir from 2023 or so.  Just last month.  He said that Bill Clinton's style was that when they were driving places he would have them pull over to talk to people along the way.  He was always late because Bill needed to get a little contact high off of talking with people along the way.
-<br>
-
-<br>
-In contrast....
-<br>
-
-<br>
-He said that Donald Trump's style is to dominate the room wherever his is at.  I must say that I'm much more like Donald Trump than Bill Clinton like that.
-<br>
-
-<br>
-I play improvised jazz music on 12 different musical instruments excessively well.  100+ solo instrumental music compositions/recordings on the websites I have been running for 27 years.  Software engineering of EV cars to museum apps with massive Bluetooth connectivity.  Educational games.  Arcade game math.  ERP system integrations.  Scheduling apps for large venues.  Javascript Podcast editors.
-<br>
-
-<br>
-I even have excellent trades skills with training from an HVAC master mechanic in pipefitting on Langley Air Force Base.  Carpentry from my first wife Ann.  Hey, she had two female dogs, FRED and LARRY!
-<br>
-
-<br>
-"I came out transfeminine."
-<br>
-
-<br>
-My best friend said: "But you're bald!"
-<br>
-
-<br>
-My response should have been: "What are you talking about?  I have hair down to my nipples!"
-<br>
-
-<br>
-I'm decent at talking with people, of course.  I'm just not so much into the contact high of it.  I get burned out quickly if it isn't 100% business.  And I'm in charge of the questioning.  This having people telling me how they would do it gets old after the decades go by.  Like, why don't you get in the race then buddy?  I'm sitting here, without pay for 3 years now, studying on the internet the differences between the metal link conveyor belts the use at Burger King vs a normal pizza oven.  It turns out that there are big differences.
-<br>
-
-<br>
-At Burger King, the flame is directly beneath while a pizza oven blows the heat in.  The Burger King Link belt is high quality stainless steel while the pizza oven is a lower quality steel.  And that makes sense because of all the fatty meat sitting directly on the metal links.
-<br>
-
-<br>
-AT Burger King, the patties are small, fatty, and kinda heavy, so the belt needs excellent tension.  A pizza is large so the weight is dispersed in a larger pattern which again means they can skimp on quality there.
-<br>
-
-<br>
-I remember in my two months at the Pizza Time in West Seattle putting the wings in some kind of metal basket and putting them through the line twice while the pizza goes through once.
-<br>
-
-<br>
-That's kind of like how I talk about my plastic dress shoes melting into the textured deck of the top of the aircraft carriers in the US Navy.  My trombone improvisations bouncing around in the hanger.
-<br>
-
-<br>
-OK, just saying that I am human with a style that is somewhat set in stone and that's a good thing.  It's OK to vote for someone else but I press on with this stuff to get my platform work out there.  I want to be heard and I don't deserve to starve for doing this work.  People say they want more out of politics than the normal gridlock and rhetoric.  I'm the strong whistleblower in this.
-<br>
-
-<br>
-----
-<br>
-
-<br>
-I have no volunteers yet.  If you contact me to volunteer, I'll obviously have you doing printing, lamininating and posting.  There is computer image organizing and meta data markup as well.  I've got about 30,000 research images now.
 <br></div>
 
 
+        <!-- end log -->
+      </div>
+    </div>
+  </div>
 
+</main>
 
-
-
-</div><!-- xposts -->
-
-<br><br>
-
-<hr />
-<div>
-
-<b>Paid for by MS RAND for PRESIDENT FEC #C00885376</b><br><br>
-
-<b>copyright Rachel Lydia Rand 1999-2026</b><br>
-all rights reserved<br>
-<br><br>
-
-<a target="youtube" href="https://www.youtube.com/watch?v=hCdv7LqhuQk">Stain, I'm going to live forever....</a><br><br>
-
-<a target="_rlr" href="/ms-rand/images2/for.jpg"><img src="/ms-rand/images2/for_rlrx-300x109.jpg" class="imageBorder" /></a>
-
-</div><br><br>
-
+<footer class="fixed-footer">
+  
+  <div class="footer-inner">
+    <div>Paid for by <a href="https://www.fec.gov/data/committee/C00885376/" target="_blank" rel="noopener noreferrer">MS RAND for PRESIDENT</a> &bull; FEC #C00885376 &bull; Copyright Rachel Lydia Rand 1999-2026</div>
+      </div>
+</footer>
 
 </body>
 </html>

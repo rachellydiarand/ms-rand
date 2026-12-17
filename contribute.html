@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Offical contribution page and campaign activity info for Rachel Lydia Rand, Republican U.S. Presidential Candidate in 2028.">
+<meta name="keywords" content="Rachel Lydia Rand, MS RAND for PRESIDENT, FEC C00885376, Portland Oregon">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
+<title>Contribute | MS RAND for President</title>
+<style>
+  :root {
+    --bg-page: #f4f6f9;
+    --bg-card: #ffffff;
+    --primary: #1a2530;
+    --accent: #2c3e50;
+    --accent-hover: #1a2530;
+    --contrib-bg: #1e4620;
+    --contrib-hover: #143216;
+    --text-main: #222222;
+    --text-muted: #555555;
+    --border: #d0d7de;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: var(--text-main);
+    background-color: var(--bg-page);
+    line-height: 1.6;
+    font-size: 16px;
+    margin: 0;
+    padding: 0 0 84px 0;
+  }
+
+  nav.top-nav {
+    background-color: var(--primary);
+    color: #ffffff;
+    padding: 12px 16px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+  }
+
+  .nav-inner {
+    max-width: 920px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .brand-group {
+    /*display: flex;
+    flex-direction: column;*/
+  }
+
+  .brand {
+    display: inline-block;
+    font-weight: 700;
+    font-size: 16.5px;
+    letter-spacing: 0.03em;
+    color: #ffffff;
+    text-decoration: none;
+    line-height: 1.2;
+  }
+
+  a.header-contribute-pill {
+    display: inline-block;
+    background-color: var(--contrib-bg);
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 12px;
+    padding: 3px 10px;
+    border-radius: 999px;
+    border: 1px solid #2f6b32;
+    text-decoration: none;
+    margin-left: 2px;    
+    line-height: 1.2;
+  }
+
+  a.header-contribute-pill:hover {
+    background-color: var(--contrib-hover);
+    text-decoration: none;
+  }
+
+  .fec-sublink {
+    font-size: 11.5px;
+    color: #cbd5e1;
+    text-decoration: none;
+    margin-top: 2px;
+  }
+
+  .fec-sublink:hover {
+    color: #ffffff;
+    text-decoration: underline;
+  }
+
+  .nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .nav-links a {
+    color: #e2e8f0;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 5px 10px;
+    border-radius: 4px;
+  }
+
+  .nav-links a:hover,
+  .nav-links a.active {
+    background-color: rgba(255, 255, 255, 0.16);
+    color: #ffffff;
+  }
+
+  .nav-links a.nav-contribute {
+    background-color: var(--contrib-bg);
+    color: #ffffff;
+    font-weight: 600;
+  }
+
+  .nav-links a.nav-contribute:hover {
+    background-color: var(--contrib-hover);
+  }
+
+  /* Contribution Callout Banner */
+  .contrib-banner {
+    background-color: #eef5ee;
+    border-bottom: 1px solid #c3dcc3;
+    padding: 12px 16px;
+  }
+
+  .contrib-inner {
+    max-width: 920px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .contrib-text {
+    font-size: 14.5px;
+    color: #1a331b;
+    margin: 0;
+  }
+
+  .contrib-text strong {
+    color: #143216;
+  }
+
+  .btn-contrib {
+    display: inline-block;
+    background-color: var(--contrib-bg);
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: 5px;
+    white-space: nowrap;
+  }
+
+  .btn-contrib:hover {
+    background-color: var(--contrib-hover);
+  }
+
+  main {
+    max-width: 920px;
+    margin: 26px auto 32px auto;
+    padding: 0 16px;
+  }
+
+  .hero {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 32px 36px;
+    margin-bottom: 28px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 28px;
+  }
+
+  .hero-content {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .profile-photo-box {
+    width: 300px;
+    height: 356px;
+    border: 1px solid #94a3b8;
+    border-radius: 6px;
+    background-color: #f8fafc;
+    overflow: hidden;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #64748b;
+    font-size: 12.5px;
+    padding: 8px;
+  }
+
+  .profile-photo-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .fec-badge {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--accent);
+    background-color: #eef2f6;
+    padding: 4px 10px;
+    border-radius: 4px;
+    margin-bottom: 12px;
+    text-decoration: none;
+  }
+
+  .fec-badge:hover {
+    background-color: #e2e8f0;
+    text-decoration: underline;
+  }
+
+  .hero h1 {
+    font-size: 29px;
+    color: var(--primary);
+    margin: 0 0 10px 0;
+    line-height: 1.25;
+  }
+
+  .hero-lead {
+    font-size: 16.5px;
+    color: #333333;
+    margin: 0 0 20px 0;
+  }
+
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .btn {
+    display: inline-block;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 10px 18px;
+    border-radius: 5px;
+    border: 1px solid var(--accent);
+  }
+
+  .btn-primary {
+    background-color: var(--accent);
+    color: #ffffff;
+  }
+
+  .btn-primary:hover {
+    background-color: var(--accent-hover);
+  }
+
+  .btn-secondary {
+    background-color: #ffffff;
+    color: var(--accent);
+  }
+
+  .btn-secondary:hover {
+    background-color: #f0f4f8;
+  }
+
+  .section-header {
+    margin: 32px 0 14px 0;
+  }
+
+  .section-header h2 {
+    font-size: 20px;
+    color: var(--primary);
+    margin: 0 0 4px 0;
+  }
+
+  .section-header p {
+    font-size: 14.5px;
+    color: var(--text-muted);
+    margin: 0;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 18px;
+    margin-bottom: 28px;
+  }
+
+  .card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 22px 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.03);
+  }
+
+  .card-tag {
+    font-size: 11.5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+    margin-bottom: 6px;
+  }
+
+  .card h3 {
+    font-size: 18px;
+    color: var(--primary);
+    margin: 0 0 8px 0;
+  }
+
+  .card p {
+    font-size: 14.5px;
+    color: #444444;
+    margin: 0 0 16px 0;
+  }
+
+  .card-link {
+    font-size: 14.5px;
+    font-weight: 600;
+    color: var(--accent);
+    text-decoration: none;
+  }
+
+  .card-link:hover {
+    text-decoration: underline;
+  }
+
+  .orientation {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: 6px;
+    padding: 20px 24px;
+    margin-top: 14px;
+  }
+
+  .orientation h3 {
+    font-size: 16.5px;
+    color: var(--primary);
+    margin: 0 0 8px 0;
+  }
+
+  .orientation p {
+    font-size: 14.5px;
+    color: #444444;
+    margin: 0 0 10px 0;
+  }
+
+  .orientation p:last-child {
+    margin-bottom: 0;
+  }
+
+  .orientation a {
+    color: var(--accent);
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .orientation a:hover {
+    text-decoration: underline;
+  }
+
+  .earnings-breakdown {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 10px 0 12px 0;
+  }
+
+  .earnings-pill {
+    font-size: 13px;
+    background-color: #f1f5f9;
+    border: 1px solid #cbd5e1;
+    color: var(--primary);
+    padding: 4px 10px;
+    border-radius: 4px;
+  }
+
+  .earnings-pill strong {
+    color: var(--accent);
+  }
+
+  /* Search Highlight Class */
+  .search-highlight {
+    background-color: #fef08a;
+    color: #111111;
+    padding: 0 2px;
+    border-radius: 2px;
+  }
+
+  .search-highlight.active-match {
+    background-color: #f97316;
+    color: #ffffff;
+  }
+
+  /* Fixed Bottom Legal, Search & Navigation Footer */
+  footer.fixed-footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 95;
+    background-color: var(--primary);
+    color: #e2e8f0;
+    border-top: 1px solid #334155;
+    padding: 9px 16px;
+    font-size: 12.5px;
+    box-shadow: 0 -2px 6px rgba(0, 0, 0, 0.14);
+  }
+
+  .footer-search-row {
+    max-width: 920px;
+    margin: 0 auto 8px auto;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #334155;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .footer-search-row label {
+    font-size: 12.5px;
+    font-weight: 600;
+    color: #ffffff;
+  }
+
+  .footer-search-row input[type="text"] {
+    padding: 4px 8px;
+    font-size: 13.5px;
+    background-color: #ffffff;
+    color: #111111;
+    border: 1px solid #64748b;
+    border-radius: 4px;
+    min-width: 160px;
+    flex: 1;
+  }
+
+  .footer-search-row button {
+    padding: 4px 10px;
+    font-size: 12.5px;
+    font-weight: 600;
+    background-color: #334155;
+    color: #ffffff;
+    border: 1px solid #475569;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+
+  .footer-search-row button:hover {
+    background-color: #475569;
+  }
+
+  .search-status {
+    font-size: 12px;
+    color: #cbd5e1;
+    min-width: 60px;
+  }
+
+  .footer-inner {
+    max-width: 920px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+
+  footer.fixed-footer a {
+    color: #e2e8f0;
+    text-decoration: none;
+  }
+
+  footer.fixed-footer a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+  }
+
+  footer.fixed-footer a.footer-contribute-pill {
+    display: inline-block;
+    background-color: var(--contrib-bg);
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 12px;
+    padding: 3px 10px;
+    border-radius: 999px;
+    border: 1px solid #2f6b32;
+    text-decoration: none;
+    margin-left: 2px;
+  }
+
+  
+  footer.fixed-footer a.footer-contribute-pill:hover {
+    background-color: var(--contrib-hover);
+    text-decoration: none;
+  }  
+
+  .highlight {
+    background-color: yellow;
+    padding: 0 4px;
+  }
+
+  .highlightRed {
+    background-color: red;
+    color: white;
+    padding: 0 4px;
+  }
+
+  .highlightDark {
+    background-color: yellow;
+    color: black !important;
+    padding: 0 4px;
+  }
+
+  .green {
+    background-color: green;
+    color: white;
+    padding: 0 4px;
+  }
+
+  @media (max-width: 640px) {
+    body {
+      padding-bottom: 116px;
+    }
+    .hero {
+      flex-direction: column-reverse;
+      padding: 24px 20px;
+    }
+    .profile-photo-box {
+      width: 132px;
+      height: 162px;
+    }
+    .hero h1 {
+      font-size: 24px;
+    }
+    .nav-inner {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+    .contrib-inner {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  }
+</style>
+</head>
+<body>
+
+<nav class="top-nav" aria-label="Primary Navigation">
+  <div class="nav-inner">
+    <div class="brand-group">
+      <a class="brand" href="index.html">RACHEL LYDIA RAND</a>  &nbsp; <a class="header-contribute-pill" href="contribute.html">Contribute</a>
+      <!-- <a class="fec-sublink" href="https://www.fec.gov/data/committee/C00885376/" target="_blank" rel="noopener noreferrer">Principal Campaign Committee: MS RAND for PRESIDENT &bull; FEC #C00885376</a>-->
+    </div>
+      </div>
+</nav>
+
+
+
+<main id="main-content">
+
+  <section class="hero" style="display: block;">
+        <h1>CONTRIBUTE <i>to</i> MS RAND <i>for</i> PRESIDENT</h1>
+    <p>
+      <b>Rachel Lydia Rand</b><br>
+      Republican U.S. Presidential Candidate in 2028<br>
+      &nbsp;&nbsp;<i>from</i> Portland Oregon<br>
+      <b>MS RAND FOR PRESIDENT</b><br>
+      principle campaign committee<br>
+      FEC #C00885376<br>
+      <i>* search <a href="https://fec.gov">FEC.gov</a> for "MS RAND"</i>
+      
+    </p>
+  </section>
+
+  <div class="card" style="margin-bottom: 24px;">
+    <div>
+      <div class="card-tag"></div>
+      <h3><span class="highlight">Contributions Methods and Links</span></h3>
+      <hr>
+      <p class="hero-lead" style="margin-bottom: 12px;">
+        <b>Online</b>: <i>* working out the details (12-16-2026)....</i>
+      </p>
+      <hr>
+      <p class="hero-lead" style="margin-bottom: 0;">
+        <b>Print and Mail</b>: <a href="contribute-form.html">Contribution Form</a>
+      </p>
+    </div>
+  </div>
+
+  <div class="card" style="margin-bottom: 24px;">
+    <div>
+      <div class="card-tag"></div>
+      <h3>Where Your Contributions Go</h3>
+      
+      <p class="hero-lead" style="margin-bottom: 0;">
+        <ol>
+          <li>Funds on hand under $30,000
+            <ul>
+              <li>Continued Personal "on the poles" advertising</li>
+              <li>Candidate travel to other cities around the nation</li>
+              <li>Candiate travel per diem</li>
+              <li>Minimal candidate salary as needed</li>
+            </ul>
+          </li>
+          <li>Funds on hand over $30,000
+            <ul>
+              <li>Billboard advertising around the nation</li>
+              <li>Candidate travel to other cities around the nation</li>
+              <li>Candiate travel per diem</li>
+              <li>Minimal candidate salary as needed</li>
+            </ul>
+          </li>
+          <li>Funds on hand in the millions
+            <ul>
+              <li>Salary for Chief of Staff</li>
+              <li>Salary for Programer Analyst Research Assistant(s)</li>
+              <li>Massive nationwide billboard advertising</li>
+              <li>Candidate and staff travel to other cities around the nation</li>
+              <li>Staff and Candidate travel per diem</li>
+              <li>Candidate salary up to the maxium of $61,000/year</li>
+            </ul>
+          </li>
+        </ol>
+      </p>
+      <br><br>
+
+      <p><i>"If no one pays me, I can't pay you.  That goes beyond even capitalism, right?"</i> -Ms. RAND</p>
+      
+      <p><i>"The common denominator of life is needing something outside of yourself."</i> -Ms. RAND</p>
+    </div>
+  </div>
+
+</main>
+
+<footer class="fixed-footer">
+  
+  <div class="footer-inner">
+    <div>Paid for by <a href="https://www.fec.gov/data/committee/C00885376/" target="_blank" rel="noopener noreferrer">MS RAND for PRESIDENT</a> &bull; FEC #C00885376 &bull; Copyright Rachel Lydia Rand 1999-2026</div>
+      </div>
+</footer>
+
+</body>
+</html>
