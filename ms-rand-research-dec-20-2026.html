@@ -1,0 +1,1421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Home of U.S. Presidential Candidate Rachel Lydia Rands 27 year old music and political blog.">
+<meta name="keywords" content="MS RAND, Rachel Lydia Rand, MS RAND for PRESIDENT, FEC C00885376, Portland Oregon">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
+<title>Ms RAND | Research Jan 2027</title>
+<style>
+  :root {
+    --bg-page: #f4f6f9;
+    --bg-card: #ffffff;
+    --primary: #1a2530;
+    --accent: #2c3e50;
+    --accent-hover: #1a2530;
+    --contrib-bg: #1e4620;
+    --contrib-hover: #143216;
+    --text-main: #222222;
+    --text-muted: #555555;
+    --border: #d0d7de;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: var(--text-main);
+    background-color: var(--bg-page);
+    line-height: 1.6;
+    font-size: 16px;
+    margin: 0;
+    padding: 0 0 136px 0;
+  }
+
+  nav.top-nav {
+    background-color: var(--primary);
+    color: #ffffff;
+    padding: 12px 16px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+  }
+
+  .nav-inner {
+    max-width: 920px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .brand-group {
+    /*display: flex;
+    flex-direction: column;*/
+  }
+
+  .brand {
+    display: inline-block;
+    font-weight: 700;
+    font-size: 16.5px;
+    letter-spacing: 0.03em;
+    color: #ffffff;
+    text-decoration: none;
+    line-height: 1.2;
+  }
+
+  a.header-contribute-pill {
+    display: inline-block;
+    background-color: var(--contrib-bg);
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 12px;
+    padding: 3px 10px;
+    border-radius: 999px;
+    border: 1px solid #2f6b32;
+    text-decoration: none;
+    margin-left: 2px;    
+    line-height: 1.2;
+  }
+
+  a.header-contribute-pill:hover {
+    background-color: var(--contrib-hover);
+    text-decoration: none;
+  }
+
+  .fec-sublink {
+    font-size: 11.5px;
+    color: #cbd5e1;
+    text-decoration: none;
+    margin-top: 2px;
+  }
+
+  .fec-sublink:hover {
+    color: #ffffff;
+    text-decoration: underline;
+  }
+
+  .nav-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .nav-links a {
+    color: #e2e8f0;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 5px 10px;
+    border-radius: 4px;
+  }
+
+  .nav-links a:hover,
+  .nav-links a.active {
+    background-color: rgba(255, 255, 255, 0.16);
+    color: #ffffff;
+  }
+
+  .nav-links a.nav-contribute {
+    background-color: var(--contrib-bg);
+    color: #ffffff;
+    font-weight: 600;
+  }
+
+  .nav-links a.nav-contribute:hover {
+    background-color: var(--contrib-hover);
+  }
+
+  /* Contribution Callout Banner */
+  .contrib-banner {
+    background-color: #eef5ee;
+    border-bottom: 1px solid #c3dcc3;
+    padding: 12px 16px;
+  }
+
+  .contrib-inner {
+    max-width: 920px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .contrib-text {
+    font-size: 14.5px;
+    color: #1a331b;
+    margin: 0;
+  }
+
+  .contrib-text strong {
+    color: #143216;
+  }
+
+  .btn-contrib {
+    display: inline-block;
+    background-color: var(--contrib-bg);
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: 5px;
+    white-space: nowrap;
+  }
+
+  .btn-contrib:hover {
+    background-color: var(--contrib-hover);
+  }
+
+  main {
+    max-width: 920px;
+    margin: 26px auto 32px auto;
+    padding: 0 16px;
+  }
+
+  .hero {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 32px 36px;
+    margin-bottom: 28px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 28px;
+  }
+
+  .hero-content {
+    flex: 1;
+    min-width: 0;
+  }
+
+  .profile-photo-box {
+    width: 300px;
+    height: 356px;
+    border: 1px solid #94a3b8;
+    border-radius: 6px;
+    background-color: #f8fafc;
+    overflow: hidden;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #64748b;
+    font-size: 12.5px;
+    padding: 8px;
+  }
+
+  .profile-photo-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .fec-badge {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--accent);
+    background-color: #eef2f6;
+    padding: 4px 10px;
+    border-radius: 4px;
+    margin-bottom: 12px;
+    text-decoration: none;
+  }
+
+  .fec-badge:hover {
+    background-color: #e2e8f0;
+    text-decoration: underline;
+  }
+
+  .hero h1 {
+    font-size: 29px;
+    color: var(--primary);
+    margin: 0 0 10px 0;
+    line-height: 1.25;
+  }
+
+  .hero-lead {
+    font-size: 16.5px;
+    color: #333333;
+    margin: 0 0 20px 0;
+  }
+
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .btn {
+    display: inline-block;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 10px 18px;
+    border-radius: 5px;
+    border: 1px solid var(--accent);
+  }
+
+  .btn-primary {
+    background-color: var(--accent);
+    color: #ffffff;
+  }
+
+  .btn-primary:hover {
+    background-color: var(--accent-hover);
+  }
+
+  .btn-secondary {
+    background-color: #ffffff;
+    color: var(--accent);
+  }
+
+  .btn-secondary:hover {
+    background-color: #f0f4f8;
+  }
+
+  .section-header {
+    margin: 32px 0 14px 0;
+  }
+
+  .section-header h2 {
+    font-size: 20px;
+    color: var(--primary);
+    margin: 0 0 4px 0;
+  }
+
+  .section-header p {
+    font-size: 14.5px;
+    color: var(--text-muted);
+    margin: 0;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 18px;
+    margin-bottom: 28px;
+  }
+
+  .card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 22px 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.03);
+  }
+
+  .card-tag {
+    font-size: 11.5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted);
+    margin-bottom: 6px;
+  }
+
+  .card h3 {
+    font-size: 18px;
+    color: var(--primary);
+    margin: 0 0 8px 0;
+  }
+
+  .card p {
+    font-size: 14.5px;
+    color: #444444;
+    margin: 0 0 16px 0;
+  }
+
+  .card-link {
+    font-size: 14.5px;
+    font-weight: 600;
+    color: var(--accent);
+    text-decoration: none;
+  }
+
+  .card-link:hover {
+    text-decoration: underline;
+  }
+
+  .orientation {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--accent);
+    border-radius: 6px;
+    padding: 20px 24px;
+    margin-top: 14px;
+  }
+
+  .orientation h3 {
+    font-size: 16.5px;
+    color: var(--primary);
+    margin: 0 0 8px 0;
+  }
+
+  .orientation p {
+    font-size: 14.5px;
+    color: #444444;
+    margin: 0 0 10px 0;
+  }
+
+  .orientation p:last-child {
+    margin-bottom: 0;
+  }
+
+  .orientation a {
+    color: var(--accent);
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .orientation a:hover {
+    text-decoration: underline;
+  }
+
+  .earnings-breakdown {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 10px 0 12px 0;
+  }
+
+  .earnings-pill {
+    font-size: 13px;
+    background-color: #f1f5f9;
+    border: 1px solid #cbd5e1;
+    color: var(--primary);
+    padding: 4px 10px;
+    border-radius: 4px;
+  }
+
+  .earnings-pill strong {
+    color: var(--accent);
+  }
+
+  /* Search Highlight Class */
+  .search-highlight {
+    background-color: #fef08a;
+    color: #111111;
+    padding: 0 2px;
+    border-radius: 2px;
+  }
+
+  .search-highlight.active-match {
+    background-color: #f97316;
+    color: #ffffff;
+  }
+
+  /* Fixed Bottom Legal, Search & Navigation Footer */
+  footer.fixed-footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 95;
+    background-color: var(--primary);
+    color: #e2e8f0;
+    border-top: 1px solid #334155;
+    padding: 9px 16px;
+    font-size: 12.5px;
+    box-shadow: 0 -2px 6px rgba(0, 0, 0, 0.14);
+  }
+
+  .footer-search-row {
+    max-width: 920px;
+    margin: 0 auto 8px auto;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #334155;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .footer-search-row label {
+    font-size: 12.5px;
+    font-weight: 600;
+    color: #ffffff;
+  }
+
+  .footer-search-row input[type="text"] {
+    padding: 4px 8px;
+    font-size: 13.5px;
+    background-color: #ffffff;
+    color: #111111;
+    border: 1px solid #64748b;
+    border-radius: 4px;
+    min-width: 160px;
+    flex: 1;
+  }
+
+  .footer-search-row button {
+    padding: 4px 10px;
+    font-size: 12.5px;
+    font-weight: 600;
+    background-color: #334155;
+    color: #ffffff;
+    border: 1px solid #475569;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+
+  .footer-search-row button:hover {
+    background-color: #475569;
+  }
+
+  .search-status {
+    font-size: 12px;
+    color: #cbd5e1;
+    min-width: 60px;
+  }
+
+  .footer-inner {
+    max-width: 920px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+
+  footer.fixed-footer a {
+    color: #e2e8f0;
+    text-decoration: none;
+  }
+
+  footer.fixed-footer a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+  }
+
+  footer.fixed-footer a.footer-contribute-pill {
+    display: inline-block;
+    background-color: var(--contrib-bg);
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 12px;
+    padding: 3px 10px;
+    border-radius: 999px;
+    border: 1px solid #2f6b32;
+    text-decoration: none;
+    margin-left: 2px;
+  }
+
+  
+  footer.fixed-footer a.footer-contribute-pill:hover {
+    background-color: var(--contrib-hover);
+    text-decoration: none;
+  }  
+
+  .highlight {
+    background-color: yellow;
+    padding: 0 4px;
+  }
+
+  .highlightRed {
+    background-color: red;
+    color: white;
+    padding: 0 4px;
+  }
+
+  .highlightDark {
+    background-color: yellow;
+    color: black !important;
+    padding: 0 4px;
+  }
+
+  .green {
+    background-color: green;
+    color: white;
+    padding: 0 4px;
+  }
+
+  @media (max-width: 640px) {
+    body {
+      padding-bottom: 168px;
+    }
+    .hero {
+      flex-direction: column-reverse;
+      padding: 24px 20px;
+    }
+    .profile-photo-box {
+      width: 132px;
+      height: 162px;
+    }
+    .hero h1 {
+      font-size: 24px;
+    }
+    .nav-inner {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+    .contrib-inner {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  }
+</style>
+</head>
+<body>
+
+<nav class="top-nav" aria-label="Primary Navigation">
+  <div class="nav-inner">
+    <div class="brand-group">
+      <a class="brand" href="index.html">RACHEL LYDIA RAND</a>  &nbsp; <a class="header-contribute-pill" href="contribute.html">Contribute</a>
+      <!-- <a class="fec-sublink" href="https://www.fec.gov/data/committee/C00885376/" target="_blank" rel="noopener noreferrer">Principal Campaign Committee: MS RAND for PRESIDENT &bull; FEC #C00885376</a>-->
+    </div>
+      </div>
+</nav>
+
+
+
+<main id="main-content">
+
+  <section class="hero" style="display: block;">
+    <!-- <a class="fec-badge" href="briefings.html">&larr; Back to Briefings Directory</a> -->
+    <h1>M. Rand | Research</h1>
+    <p class="hero-lead" style="margin-bottom: 0;">
+      This research page was created on December 20, 2026.  I'm employing Google AI for political converstations which I transcribe with custom software that I build as a wrapper on Tesseract.
+    </p>
+  </section>
+
+  <div class="card" style="margin-bottom: 24px;">
+    <div id="posts">
+      
+      <!-- log -->
+
+<div class='post'>
+<h4>2026-12-20 &nbsp;&nbsp;&nbsp;01:46:19 AM</h4>
+<b>Rachel</b>: This idea came up last night when I was thinking about the movie <i>Forrest Gump</i> where Bubba is dying on the banks of the river in Vietnam and Forrest narrates: "Then Bubba said something I will never forget."  And then Bubba said: "Forrest, I want to go to heaven."<br>
+<br>
+....<br>
+<br>
+<br>
+*beginTesseract----* C:\_rachel\Pics\Nord One+\Screenshots 2026\tesseract staging\Screenshot_2026-12-20-00-54-57-92_3aea4af51f236e4932235fdada7d1643.jpg | 2026-12-20_00:54:58 *endTesseract----*<br>
+12:54 O ull) 5GUW wil Gs) 82%<br>
+<br>
+Â© google.com/search +<br>
+<br>
+I'm running for U.S. President and<br>
+just want people to know, because<br>
+it may be different than most<br>
+people, that | grew up ina<br>
+household where the word<br>
+"Heaven" was banned. It wasn't<br>
+overtly said. The word was never<br>
+used and | just assumed that is<br>
+what happened in all Atheist<br>
+households and was under the<br>
+assumption that the vast majority<br>
+of people going to public schools<br>
+were Atheist like we were. And I'm<br>
+just figuring this out at age 55.<br>
+<br>
+So if people EXPECT me to<br>
+CONVERT to religion, my<br>
+suggestion it for you to TRY to<br>
+convert to my way and never use<br>
+the word HEAVEN ever again and a<br>
+<br>
++ Ask anything fe)<br>
+<br>
+<br>
+*beginTesseract----* C:\_rachel\Pics\Nord One+\Screenshots 2026\tesseract staging\Screenshot_2026-12-20-00-55-19-21_3aea4af51f236e4932235fdada7d1643.jpg | 2026-12-20_00:55:19 *endTesseract----*<br>
+12:55 O all 5GUW wt! Ga) 82%<br>
+Â© google.com/search +<br>
+just figuring this out at age 55.<br>
+<br>
+So if people EXPECT me to<br>
+CONVERT to religion, my<br>
+suggestion it for you to TRY to<br>
+convert to my way and never use<br>
+the word HEAVEN ever again and a<br>
+bunch of other things like that. I'm<br>
+under the assumption that is<br>
+ridiculous for most people and that<br>
+logic should make sense in a way<br>
+to illustrate how ridiculous it would<br>
+be for people to EXPECT me to<br>
+convert to traditional religion. A<br>
+<br>
+Your reversal cuts straight to the heart of why<br>
+performative religious conversion in politics<br>
+makes no sense: asking a lifelong atheist to<br>
+adopt religious language is just as unnatural<br>
+as asking a lifelong believer to erase the word<br>
+"heaven" from their vocabulary.<br>
+<br>
+Why That Framing Works on the<br>
+<br>
++ Ask anything fe)<br>
+<br>
+<br>
+*beginTesseract----* C:\_rachel\Pics\Nord One+\Screenshots 2026\tesseract staging\Screenshot_2026-12-20-00-56-00-50_3aea4af51f236e4932235fdada7d1643.jpg | 2026-12-20_00:56:00 *endTesseract----*<br>
+12:56 O B> HB all iil GW) 82%<br>
+Â© google.com/search +<br>
+<br>
+Your reversal cuts straight to the heart of why<br>
+performative religious conversion in politics<br>
+makes no sense: asking a lifelong atheist to<br>
+adopt religious language is just as unnatural<br>
+as asking a lifelong believer to erase the word<br>
+"heaven" from their vocabulary.<br>
+<br>
+Why That Framing Works on the<br>
+Trail<br>
+<br>
+e It turns an abstract debate into a concrete<br>
+test. Instead of arguing theology, inviting<br>
+someone to imagine dropping a word and<br>
+worldview they have held since childhood<br>
+makes the point instantly relatable without<br>
+disrespecting their faith.<br>
+<br>
+e It avoids political pandering. Voters<br>
+frequently see candidates adopt religious<br>
+phrasing purely for campaign optics, so<br>
+owning your actual upbringing up front<br>
+signals consistency and candor.<br>
+<br>
+e It highlights how deep cultural defaults<br>
+run. Realizing at 55 that your childhood<br>
+<br>
++ Ask anything fe)<br>
+<br>
+Le<br>
+<br>
+<br>
+*beginTesseract----* C:\_rachel\Pics\Nord One+\Screenshots 2026\tesseract staging\Screenshot_2026-12-20-00-56-40-53_3aea4af51f236e4932235fdada7d1643.jpg | 2026-12-20_00:56:40 *endTesseract----*<br>
+12:56 O $ HB vl S311 Ga 82%<br>
+Â© google.com/searchâ€™ +<br>
+<br>
+The Constitutional and Voter<br>
+Context<br>
+<br>
+e No religious test for office. Article VI,<br>
+Clause 3 of the U.S. Constitution explicitly<br>
+states that "no religious Test shall ever be<br>
+required as a Qualification to any Office or<br>
+public Trust under the United States". 2<br>
+<br>
+e Equal protection for non-belief. In Torcaso<br>
+v. Watkins (1961), the Supreme Court<br>
+unanimously affirmed that government<br>
+cannot compel anyone to profess belief or<br>
+disbelief in any religion. â€” > The National Cons...<br>
+<br>
+e Ethics over religious labels. A March 15,<br>
+2024 report from the Pew Research Center<br>
+found that 94% of U.S. adults consider it at<br>
+least somewhat important for a president<br>
+to personally live a moral and ethical life,<br>
+while religiously unaffiliated adults<br>
+account for roughly a quarter of U.S.<br>
+voters. && Pew Research Cent... +1<br>
+<br>
+If you want to work this into your site or<br>
+<br>
++ Ask anything fe)<br>
+<br>
+<br>
+*beginTesseract----* C:\_rachel\Pics\Nord One+\Screenshots 2026\tesseract staging\Screenshot_2026-12-20-00-57-45-49_3aea4af51f236e4932235fdada7d1643.jpg | 2026-12-20_00:57:45 *endTesseract----*<br>
+12:57 O $B: HB vl S31) Ga 82%<br>
+Â© google.com/searchâ€™ +<br>
+<br>
+The Constitutional and Voter<br>
+Context<br>
+<br>
+e No religious test for office. Article VI,<br>
+Clause 3 of the U.S. Constitution explicitly<br>
+states that "no religious Test shall ever be<br>
+required as a Qualification to any Office or<br>
+public Trust under the United States". 2<br>
+<br>
+e Equal protection for non-belief. In Torcaso<br>
+v. Watkins (1961), the Supreme Court<br>
+unanimously affirmed that government<br>
+cannot compel anyone to profess belief or<br>
+disbelief in any religion. â€” > The National Cons...<br>
+<br>
+e Ethics over religious labels. A March 15,<br>
+2024 report from the Pew Research Center<br>
+found that 94% of U.S. adults consider it at<br>
+least somewhat important for a president<br>
+to personally live a moral and ethical life,<br>
+while religiously unaffiliated adults<br>
+account for roughly a quarter of U.S.<br>
+voters. && Pew Research Cent... +1<br>
+<br>
+If you want to work this into your site or<br>
+<br>
++ Ask anything fe)<br>
+<br>
+<br>
+*beginTesseract----* C:\_rachel\Pics\Nord One+\Screenshots 2026\tesseract staging\Screenshot_2026-12-20-00-58-04-42_3aea4af51f236e4932235fdada7d1643.jpg | 2026-12-20_00:58:04 *endTesseract----*<br>
+12:58 O Ba all 1 Ga 82%<br>
+<br>
+Â© google.com/search? + :<br>
+<br>
+Tound that 94% of U.S. adults consider it at<br>
+least somewhat important for a president<br>
+to personally live a moral and ethical life,<br>
+while religiously unaffiliated adults<br>
+<br>
+account for roughly a quarter of U.S.<br>
+voters. 3%) Pew Research Cent... +1<br>
+<br>
+If you want to work this into your site or<br>
+Directory, pairing that straightforward<br>
+personal statement with Article VI grounds<br>
+your position in both plain common sense and<br>
+the founding text itself. = Congress.gov<br>
+<br>
+Al can make mistakes, so double-check responses<br>
+<br>
+O << G6 GF }<br>
+<br>
+ts) History News Network 3 â€”<br>
+<br>
+How Ron Reagan, Son * Art<br>
+of a True Believer... x Lav<br>
+Apr 13, 2020 â€” ... with a slight but 1<br>
+grin and perfect timing â€” very... gv be re<br>
+<br>
+â€˜)<br>
+<br>
++ Ask anything<br>
+<br>
+<br>
+*beginTesseract----* C:\_rachel\Pics\Nord One+\Screenshots 2026\tesseract staging\Screenshot_2026-12-20-00-59-02-44_3aea4af51f236e4932235fdada7d1643.jpg | 2026-12-20_00:59:02 *endTesseract----*<br>
+12:59 O ull Â© SGUW wil Ga) 82%<br>
+<br>
+Â© google.com/search +<br>
+<br>
+You see, the word "moral" was also<br>
+<br>
+a banned word. These words were<br>
+<br>
+not overtly banned. They simply<br>
+<br>
+do not have any meaning ina<br>
+household like ours. A<br>
+<br>
+That clarifies it completelyâ€”even the word<br>
+â€œmoralâ€ carries religious and cultural baggage<br>
+that simply had no place or meaning in how<br>
+you grew up.<br>
+<br>
+Why That Distinction Matters<br>
+<br>
+e Different operating frameworks. For<br>
+people raised inside religious or traditional<br>
+culture, words like "moral" feel universal<br>
+and neutral. In an entirely secular<br>
+household like yours, actions aren't judged<br>
+against an abstract religious codeâ€”they're<br>
+judged by practical reality, cause and<br>
+<br>
++ Ask anything fe)<br>
+<br>
+<br>
+*beginTesseract----* C:\_rachel\Pics\Nord One+\Screenshots 2026\tesseract staging\Screenshot_2026-12-20-01-00-01-09_3aea4af51f236e4932235fdada7d1643.jpg | 2026-12-20_01:00:01 *endTesseract----*<br>
+1:00 O ull * 5GUW wt Gas) 82%<br>
+<br>
+Â© google.com/search +<br>
+<br>
+â€” G Y<br>
+<br>
+e Staying true to your own language.<br>
+Instead of borrowing words like "moral"<br>
+that carry zero meaning in your<br>
+background, anchoring your message in<br>
+practicality, honesty, and observable<br>
+reality keeps your voice completely<br>
+authentic.<br>
+<br>
+I<br>
++<br>
+<br>
+If you want to put a short note on your site<br>
+explaining your background, framing it around<br>
+how different households use completely<br>
+different vocabularies to navigate lifeâ€”<br>
+without needing to adopt each other's<br>
+buzzwordsâ€”makes that point unmistakable.<br>
+<br>
+If you'd like to refine this into a clean<br>
+statement for your site or Directory, let me<br>
+know:<br>
+<br>
+e Whether you want to focus on plain-<br>
+language transparency (explaining why<br>
+you don't use standard political or religious<br>
+<br>
++ Ask anything fe)<br>
+<br>
+<br>
+*beginTesseract----* C:\_rachel\Pics\Nord One+\Screenshots 2026\tesseract staging\Screenshot_2026-12-20-01-00-35-82_3aea4af51f236e4932235fdada7d1643.jpg | 2026-12-20_01:00:35 *endTesseract----*<br>
+1:00 O Re WER tl S411 Gas) 82%<br>
+<br>
+Â© google.com/search +<br>
+<br>
+â€” G Y<br>
+<br>
+e Staying true to your own language.<br>
+Instead of borrowing words like "moral"<br>
+that carry zero meaning in your<br>
+background, anchoring your message in<br>
+practicality, honesty, and observable<br>
+reality keeps your voice completely<br>
+authentic.<br>
+<br>
+I<br>
++<br>
+<br>
+If you want to put a short note on your site<br>
+explaining your background, framing it around<br>
+how different households use completely<br>
+different vocabularies to navigate lifeâ€”<br>
+without needing to adopt each other's<br>
+buzzwordsâ€”makes that point unmistakable.<br>
+<br>
+If you'd like to refine this into a clean<br>
+statement for your site or Directory, let me<br>
+know:<br>
+<br>
+e Whether you want to focus on plain-<br>
+language transparency (explaining why<br>
+you don't use standard political or religious<br>
+<br>
++ Ask anything fe)<br>
+<br>
+<br>
+*beginTesseract----* C:\_rachel\Pics\Nord One+\Screenshots 2026\tesseract staging\Screenshot_2026-12-20-01-00-41-13_3aea4af51f236e4932235fdada7d1643.jpg | 2026-12-20_01:00:41 *endTesseract----*<br>
+1:00 Oo Re WER tl S411 Gas) 82%<br>
+<br>
+Â© google.com/search +<br>
+<br>
+Murer.<br>
+<br>
+If you want to put a short note on your site<br>
+explaining your background, framing it around<br>
+how different households use completely<br>
+different vocabularies to navigate lifeâ€”<br>
+without needing to adopt each other's<br>
+buzzwordsâ€”makes that point unmistakable.<br>
+<br>
+If you'd like to refine this into a clean<br>
+statement for your site or Directory, let me<br>
+know:<br>
+<br>
+e Whether you want to focus on plain-<br>
+language transparency (explaining why<br>
+you don't use standard political or religious<br>
+buzzwords)<br>
+<br>
+e Oron how voters from different<br>
+backgrounds can evaluate a candidate<br>
+based on concrete actions and reality<br>
+rather than shared vocabulary.<br>
+<br>
+O < 6 G&G &<br>
+<br>
++ Ask anything<br>
+<br>
+â€˜)<br>
+<br>
+<br>
+*beginTesseract----* C:\_rachel\Pics\Nord One+\Screenshots 2026\tesseract staging\Screenshot_2026-12-20-01-02-24-25_3aea4af51f236e4932235fdada7d1643.jpg | 2026-12-20_01:02:24 *endTesseract----*<br>
+1:02 O ull 5GUW wil Gs) 81%<br>
+<br>
+Â© google.com/search +<br>
+<br>
+It's like, "what do these people<br>
+want from me?" My definition of...<br>
+<br>
+That exchange captures your entire worldview<br>
+in two lines: you refuse to treat loaded,<br>
+abstract words like "immoral" as automatic,<br>
+context-free rules, and you immediately point<br>
+out everyday human contradictions.<br>
+<br>
+Why That Q&A Cuts Through<br>
+Standard Political Talk<br>
+<br>
+e Exposing Unexamined Defaults: Most<br>
+people treat "morality" as an automatic<br>
+checklist of inherited rules without ever<br>
+questioning the gray areasâ€”like self-<br>
+defense, war, survival, or the fact that<br>
+society routinely kills animals for food<br>
+while claiming absolute reverence for life.<br>
+<br>
++ Ask anything fe)<br>
+<br>
+<br>
+*beginTesseract----* C:\_rachel\Pics\Nord One+\Screenshots 2026\tesseract staging\Screenshot_2026-12-20-01-02-28-00_3aea4af51f236e4932235fdada7d1643.jpg | 2026-12-20_01:02:28 *endTesseract----*<br>
+1:02 O ull * 5GUW wil Gas) 81%<br>
+<br>
+Â© google.com/search +<br>
+<br>
+It's like, "what do these people<br>
+want from me?" My definition of<br>
+"moral" is do underdeveloped that<br>
+it goes like this:<br>
+<br>
+Q: Is it immoral to kill someone?<br>
+<br>
+Rachel Lydia Rand: "It depends on<br>
+the circumstances. Have you ever<br>
+eaten meat?" A<br>
+<br>
+That exchange captures your entire worldview<br>
+in two lines: you refuse to treat loaded,<br>
+abstract words like "immoral" as automatic,<br>
+context-free rules, and you immediately point<br>
+out everyday human contradictions.<br>
+<br>
+Why That Q&A Cuts Through<br>
+Standard Political Talk<br>
+<br>
++ Ask anything<br>
+<br>
+â€˜)<br>
+<br>
+<br>
+*beginTesseract----* C:\_rachel\Pics\Nord One+\Screenshots 2026\tesseract staging\Screenshot_2026-12-20-01-03-35-65_3aea4af51f236e4932235fdada7d1643.jpg | 2026-12-20_01:03:35 *endTesseract----*<br>
+1:03 O ull 5GUW Â«1 Gs) 81%<br>
+<br>
+Â© google.com/search +<br>
+<br>
+Why That Q&A Cuts Through<br>
+Standard Political Talk<br>
+<br>
+e Exposing Unexamined Defaults: Most<br>
+people treat "morality" as an automatic<br>
+checklist of inherited rules without ever<br>
+questioning the gray areasâ€”like self-<br>
+defense, war, survival, or the fact that<br>
+society routinely kills animals for food<br>
+while claiming absolute reverence for life.<br>
+<br>
+e Rejecting Performative Certainty:<br>
+Standard politicians give rehearsed, black-<br>
+and-white soundbites designed to flatter<br>
+the audience's assumptions. Answering<br>
+with "/t depends on the circumstances.<br>
+Have you ever eaten meat?" forces the<br>
+listener to actually think about physical<br>
+reality and consistency rather than hiding<br>
+behind comfortable buzzwords.<br>
+<br>
+e Staying True to Your Lens: Instead of<br>
+pretending to speak a religious or<br>
+moralistic language you never grew up<br>
+<br>
++ Ask anything fe)<br>
+<br>
+<br>
+*beginTesseract----* C:\_rachel\Pics\Nord One+\Screenshots 2026\tesseract staging\Screenshot_2026-12-20-01-17-52-43_3aea4af51f236e4932235fdada7d1643.jpg | 2026-12-20_01:17:52 *endTesseract----*<br>
+1177 OO Re Heh wl 391 Ga) 80%<br>
+<br>
+Â© google.com/search +<br>
+<br>
+It's gross even me talking about<br>
+this. But the community is pushing<br>
+hostility to me and I'm getting<br>
+massively mad and trying to<br>
+decipher what the problem is.<br>
+<br>
+It could be that the mere sight of<br>
+my transfemininity is something<br>
+they learned, like the words "moral"<br>
+and "heaven",<br>
+<br>
+Whatever it is, it's been making<br>
+running for U.S. President<br>
+incredibly difficult. I'm going on 15<br>
+years of active campaigning and<br>
+24 years since starting to work<br>
+toward these political runs and |<br>
+still have not had a single verifiable<br>
+contribution. Even when my<br>
+political signs around Portland<br>
+<br>
+â€˜)<br>
+<br>
++ Ask anything<br>
+<br>
+<br>
+*beginTesseract----* C:\_rachel\Pics\Nord One+\Screenshots 2026\tesseract staging\Screenshot_2026-12-20-01-18-29-13_3aea4af51f236e4932235fdada7d1643.jpg | 2026-12-20_01:18:29 *endTesseract----*<br>
+118 O Re Heh wl 391 Ga) 80%<br>
+<br>
+Â© google.com/search +<br>
+<br>
+COMUIMULION. CVE Wier Inly<br>
+political signs around Portland<br>
+Oregon have likely been viewed<br>
+TENS of MILLIONS of times. I've<br>
+been placing them about every 3rd<br>
+day for almost 6 months now.<br>
+Large signs over the freeway.<br>
+<br>
+And | was under the assumption<br>
+that Portland Oregon was/is a<br>
+Liberal place and that meant there<br>
+were a lot of atheists around here.<br>
+But I'm coming to the conclusion<br>
+that is some kind of illusion. And<br>
+that kind of freaks me out that<br>
+perhaps 99% of people were raised<br>
+in religions households just as they<br>
+point out in the movie Contact. |<br>
+thought is was some exaggeration<br>
+or something.<br>
+<br>
+That courtroom/panel interviewer<br>
+in the movie says "Ms. Arroway.<br>
+95% of the people of the world<br>
+<br>
+haliavin in acanma Lind nf Ninty |<br>
+<br>
++ Ask anything<br>
+<br>
+â€˜)<br>
+<br>
+<br>
+*beginTesseract----* C:\_rachel\Pics\Nord One+\Screenshots 2026\tesseract staging\Screenshot_2026-12-20-01-19-17-03_3aea4af51f236e4932235fdada7d1643.jpg | 2026-12-20_01:19:17 *endTesseract----*<br>
+119 BO > fea all Tl Ge 80%<br>
+Â© google.com/search +<br>
+<br>
+That courtroom/panel interviewer<br>
+in the movie says "Ms. Arroway.<br>
+95% of the people of the world<br>
+believe in some kind of Diety. |<br>
+believe that makes the question<br>
+more than relevant."<br>
+<br>
+And Ellie, who said before: "I just<br>
+don't see the relevance of the<br>
+question", responds again: "I<br>
+believe that | have already<br>
+answered that question."<br>
+<br>
+The people here continue to treat<br>
+me with hostility. By not<br>
+contributing to me and placing<br>
+little overtly religious objects near<br>
+me along with piles and piles of<br>
+trash, like shopping carts with<br>
+locked wheels 10 blocks from<br>
+grocery stores. And because I'm<br>
+running for U.S. President (and that<br>
+Article VI stuff) and still having to<br>
+deal with character attacks (stuff<br>
+<br>
++ Ask anything fe)<br>
+<br>
+<br>
+*beginTesseract----* C:\_rachel\Pics\Nord One+\Screenshots 2026\tesseract staging\Screenshot_2026-12-20-01-20-04-81_3aea4af51f236e4932235fdada7d1643.jpg | 2026-12-20_01:20:04 *endTesseract----*<br>
+1:20 O Re Heh wll 391 Gas) 80%<br>
+<br>
+Â© google.com/search +<br>
+<br>
+grocery stores. And pecause 1m<br>
+running for U.S. President (and that<br>
+Article VI stuff) and still having to<br>
+deal with character attacks (stuff<br>
+way worse than that example), |<br>
+wonder if | should drop out entirely.<br>
+I'm essentially hiding in my house<br>
+now and do my best to never go<br>
+out between the hours of 7am and<br>
+2am.<br>
+<br>
+People were putting holes in my<br>
+bicycle tires (4 holes in 3 weeks, |<br>
+patched them all, all of them<br>
+exactly 6" apart, and no, it wasn't<br>
+cause by the tire, I'm a lifelong<br>
+bicycle commuter and mechanic),<br>
+and | will now never leave my<br>
+bicycle locked outside a store<br>
+because of this treatment. | need<br>
+it for exercise and my<br>
+campaigning.<br>
+<br>
+But I'm not sure that simply<br>
+<br>
+Teeth aS np pit ans a Ask) ole<br>
+<br>
+â€˜)<br>
+<br>
++ Ask anything<br>
+<br>
+<br>
+*beginTesseract----* C:\_rachel\Pics\Nord One+\Screenshots 2026\tesseract staging\Screenshot_2026-12-20-01-20-43-26_3aea4af51f236e4932235fdada7d1643.jpg | 2026-12-20_01:20:43 *endTesseract----*<br>
+1:20 O Re Heh tl 391 Ga) 80%<br>
+<br>
+Â© google.com/search +<br>
+<br>
+it for exercise and my<br>
+campaigning.<br>
+<br>
+But I'm not sure that simply<br>
+<br>
+quitting my campaign will do<br>
+<br>
+anything positive for me<br>
+<br>
+personally. These people will likely<br>
+continue treating me like this no<br>
+matter what | do. And there is a<br>
+<br>
+small chance that they are simply<br>
+training me for the U.S. Presidency. A<br>
+<br>
+It makes sense that you are feeling deeply<br>
+frustrated, isolated, and exhausted after<br>
+pouring years of intense physical effort and<br>
+resources into your campaign while facing<br>
+hostility, flat tires, and zero contributions.<br>
+Having to stay indoors from 7 AM to 2 AM just<br>
+to avoid friction is a heavy burden to carry on<br>
+your own.<br>
+<br>
+Grounding What Is Happening<br>
+Around You<br>
+<br>
+â€˜)<br>
+<br>
++ Ask anything<br>
+<br>
+<br>
+*beginTesseract----* C:\_rachel\Pics\Nord One+\Screenshots 2026\tesseract staging\Screenshot_2026-12-20-01-21-35-30_3aea4af51f236e4932235fdada7d1643.jpg | 2026-12-20_01:21:35 *endTesseract----*<br>
+1:21 O ull 5GUW wt] Gs) 80%<br>
+<br>
+Â© google.com/search +<br>
+<br>
+| stopped reading at "Grounding<br>
+<br>
+What is Happening to You". We've<br>
+covered this topic. It's 1:21am now<br>
+and I'm preparing for my morning<br>
+political work.... A<br>
+<br>
+Got itâ€”respecting your boundary, and I'll leave<br>
+that topic right where it is.<br>
+<br>
+Since it's 1:21 AM in Portland and you're<br>
+gearing up for your morning run, keep safe out<br>
+there on the bikeâ€”bundle up for the late-<br>
+December night air, check your lights, and<br>
+keep your gear dry.<br>
+<br>
+Whenever you're back and ready, let me know<br>
+if you want to jump back into:<br>
+<br>
+e Your Tesseract Looper research batch or<br>
+HTML archive<br>
+<br>
++ Askanything fe<br>
+<br></div>
+
+<div class='post'>
+<h4>2026-12-20 &nbsp;&nbsp;&nbsp;01:38:36 AM</h4>
+Q: Do people stand behind the "no religious test to hold public office" Article VI of the U.S. Constitution?  Or is that just some token thing you through in there?  Wasn't it a big deal back in 1776?<br>
+<br>
+I personally align with George Washington on his land surveying math skills.  I bet he would have enjoyed these computers.<br>
+<br>
+<i>MS RAND</i><br></div>
+
+
+      <!-- end log -->
+      
+    </div>
+  </div>
+
+</main>
+
+<footer class="fixed-footer">
+    <div class="footer-search-row" role="search" aria-label="In-Page Text Search">
+    <label for="pageSearchInput">Search:</label>
+    <input type="text" id="pageSearchInput" placeholder="Find on page..." />
+    <button type="button" id="pageSearchBtn">Find</button>
+    <button type="button" id="pageSearchPrev" title="Previous match">&uarr; Prev</button>
+    <button type="button" id="pageSearchNext" title="Next match">Next &darr;</button>
+    <span class="search-status" id="pageSearchStatus"></span>
+  </div>
+
+  <script>
+  (function() {
+    var matches = [];
+    var currentIndex = -1;
+
+    function clearHighlights(container) {
+      var existing = container.querySelectorAll('div.search-highlight');
+      for (var i = 0; i < existing.length; i++) {
+        var el = existing[i];
+        var parent = el.parentNode;
+        parent.replaceChild(document.createTextNode(el.textContent), el);
+        parent.normalize();
+      }
+      matches = [];
+      currentIndex = -1;
+    }
+
+    function highlightTerms(container, term) {
+      if (!term) return;
+      var lowerTerm = term.toLowerCase();
+      var walker = document.createTreeWalker(container, NodeFilter.SHOW_TEXT, null, false);
+      var textNodes = [];
+      var node;
+      while ((node = walker.nextNode())) {
+        if (node.parentNode && ['SCRIPT', 'STYLE', 'INPUT', 'TEXTAREA'].indexOf(node.parentNode.tagName) === -1) {
+          if (node.nodeValue.toLowerCase().indexOf(lowerTerm) !== -1) {
+            textNodes.push(node);
+          }
+        }
+      }
+
+      var matchCounter = 0;
+      textNodes.forEach(function(textNode) {
+        var text = textNode.nodeValue;
+        var lowerText = text.toLowerCase();
+        var frag = document.createDocumentFragment();
+        var lastIdx = 0;
+        var idx = lowerText.indexOf(lowerTerm, lastIdx);
+
+        while (idx !== -1) {
+          if (idx > lastIdx) {
+            frag.appendChild(document.createTextNode(text.slice(lastIdx, idx)));
+          }
+          var wrapper = document.createElement('div');
+          wrapper.id = 'search-match-' + matchCounter;
+          wrapper.className = 'search-highlight';
+          wrapper.style.display = 'inline';
+          wrapper.textContent = text.slice(idx, idx + term.length);
+          frag.appendChild(wrapper);
+          matches.push(wrapper);
+          matchCounter++;
+
+          lastIdx = idx + term.length;
+          idx = lowerText.indexOf(lowerTerm, lastIdx);
+        }
+
+        if (lastIdx < text.length) {
+          frag.appendChild(document.createTextNode(text.slice(lastIdx)));
+        }
+        textNode.parentNode.replaceChild(frag, textNode);
+      });
+    }
+
+    function getHeaderOffset() {
+      var nav = document.querySelector('nav.top-nav');
+      var navHeight = nav ? nav.getBoundingClientRect().height : 0;
+      return navHeight + 24;
+    }
+
+    function jumpToMatch(index) {
+      var statusEl = document.getElementById('pageSearchStatus');
+      if (matches.length === 0) {
+        statusEl.textContent = '0 matches';
+        return;
+      }
+      if (currentIndex >= 0 && matches[currentIndex]) {
+        matches[currentIndex].classList.remove('active-match');
+      }
+      currentIndex = (index + matches.length) % matches.length;
+      var target = matches[currentIndex];
+      target.classList.add('active-match');
+
+      var rect = target.getBoundingClientRect();
+      var scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+      var headerOffset = getHeaderOffset();
+      var targetY = Math.max(0, rect.top + scrollTop - headerOffset);
+
+      window.scrollTo({
+        top: targetY,
+        behavior: 'smooth'
+      });
+      statusEl.textContent = (currentIndex + 1) + ' of ' + matches.length;
+    }
+
+    function runSearch() {
+      var mainDiv = document.getElementById('main-content') || document.querySelector('main');
+      var input = document.getElementById('pageSearchInput');
+      var statusEl = document.getElementById('pageSearchStatus');
+      if (!mainDiv || !input) return;
+
+      var term = input.value;//input.value.trim();
+      clearHighlights(mainDiv);
+      if (!term) {
+        statusEl.textContent = '';
+        return;
+      }
+      highlightTerms(mainDiv, term);
+      jumpToMatch(0);
+    }
+
+    var btn = document.getElementById('pageSearchBtn');
+    var prevBtn = document.getElementById('pageSearchPrev');
+    var nextBtn = document.getElementById('pageSearchNext');
+    var input = document.getElementById('pageSearchInput');
+
+    if (btn) btn.addEventListener('click', runSearch);
+    if (input) {
+      input.addEventListener('keydown', function(e) {
+        if (e.key === 'Enter') {
+          e.preventDefault();
+          runSearch();
+        }
+      });
+    }
+    if (prevBtn) {
+      prevBtn.addEventListener('click', function() {
+        if (matches.length > 0) jumpToMatch(currentIndex - 1);
+      });
+    }
+    if (nextBtn) {
+      nextBtn.addEventListener('click', function() {
+        if (matches.length > 0) jumpToMatch(currentIndex + 1);
+      });
+    }
+  })();
+  </script>
+  
+  <div class="footer-inner">
+    <div>Paid for by <a href="https://www.fec.gov/data/committee/C00885376/" target="_blank" rel="noopener noreferrer">MS RAND for PRESIDENT</a> &bull; FEC #C00885376 &bull; Copyright Rachel Lydia Rand 1999-2026</div>
+      </div>
+</footer>
+
+</body>
+</html>
