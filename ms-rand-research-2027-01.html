@@ -3124,6 +3124,8 @@ of mainstream entertainment, gambling, or<br>
     <button type="button" id="pageSearchBtn">Find</button>
     <button type="button" id="pageSearchPrev" title="Previous match">&uarr; Prev</button>
     <button type="button" id="pageSearchNext" title="Next match">Next &darr;</button>
+    <button type="button" id="btnScrollTop" title="TOP">TOP</button>
+    <button type="button" id="btnClear" title="TOP">CLEAR</button>
     <span class="search-status" id="pageSearchStatus"></span>
   </div>
 
@@ -3237,11 +3239,20 @@ of mainstream entertainment, gambling, or<br>
       jumpToMatch(0);
     }
 
+    function DoClearSearch() {
+      document.getElementById('pageSearchInput').value = "";
+      runSearch();
+    }
+
     var btn = document.getElementById('pageSearchBtn');
     var prevBtn = document.getElementById('pageSearchPrev');
     var nextBtn = document.getElementById('pageSearchNext');
     var input = document.getElementById('pageSearchInput');
+    var btnScrollTop = document.getElementById('btnScrollTop');
+    var btnClear = document.getElementById('btnClear');
 
+    if(btnClear) btnClear.addEventListener('click', DoClearSearch);
+    if(btnScrollTop) btnScrollTop.addEventListener('click', DoScrollToTop);
     if (btn) btn.addEventListener('click', runSearch);
     if (input) {
       input.addEventListener('keydown', function(e) {
@@ -3262,6 +3273,10 @@ of mainstream entertainment, gambling, or<br>
       });
     }
   })();
+
+  function DoScrollToTop() {
+    window.scrollTo(0, 0);
+  }
   </script>
   
   <div class="footer-inner">
